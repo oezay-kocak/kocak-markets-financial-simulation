@@ -82,7 +82,7 @@ class MarketsView(QFrame):
         layout.addWidget(
             ViewHeader(
                 "Markets",
-                "Search, filter and inspect the legacy market universe in the new terminal shell",
+                "Explore financial instruments, price history and economic drivers",
                 ["Refresh", "Export"],
             )
         )

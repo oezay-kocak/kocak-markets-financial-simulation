@@ -1,10 +1,17 @@
-# Screenshot guide
+# Kocak Markets — Screenshot guide
 
 Current portfolio images live in `docs/assets/` and are linked from the
 [README](../README.md). They show one real Heterogeneous World, seed 1729, after
 75 daily steps on 17 March 1990. `tools/portfolio_captures.py` reproduces them
 through the actual Qt shell; its before/after digest checks that navigation does
-not mutate world, player or RNG state.
+not mutate world, player or RNG state. The six images were regenerated on
+25 October 2026 with Kocak Markets branding and the official subtitle.
+
+Use a fresh isolated evidence directory when reproducing the images:
+
+```powershell
+.\.venv\Scripts\python.exe tools/portfolio_captures.py --evidence-dir .cache/kocak-markets-captures
+```
 
 | Image | Purpose |
 | --- | --- |

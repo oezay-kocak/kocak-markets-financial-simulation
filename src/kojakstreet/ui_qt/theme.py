@@ -1,4 +1,4 @@
-"""Qt theme tokens for the Kojak Street Pro interface."""
+"""Qt theme tokens for the Kocak Markets interface."""
 
 APP_STYLESHEET = """
 QMainWindow, QWidget {

@@ -32,7 +32,7 @@ from kojakstreet.core.established_world import WorldGenerationConfig, WorldMode
 class NewSimulationDialog(QDialog):
     def __init__(self, parent=None) -> None:
         super().__init__(parent)
-        self.setWindowTitle("New Simulation")
+        self.setWindowTitle("Kocak Markets | New Simulation")
         self.setMinimumWidth(820)
         layout = QVBoxLayout(self)
         title = QLabel("NEW SIMULATION")
@@ -124,7 +124,7 @@ class GenerationProgressDialog(QDialog):
         self.process = QProcess(self)
         self._stdout_buffer = ""
         self.completed = False
-        self.setWindowTitle("Generating Established World")
+        self.setWindowTitle("Kocak Markets | Generating Established World")
         self.setMinimumWidth(620)
         layout = QVBoxLayout(self)
         self.heading = QLabel(f"ESTABLISHED WORLD · SEED {config.seed} · {config.prehistory_years} YEARS")

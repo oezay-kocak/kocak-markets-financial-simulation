@@ -1,2 +1,2 @@
-"""Reusable PySide6 widgets for Kojak Street Pro."""
+"""Reusable PySide6 widgets for Kocak Markets."""
 

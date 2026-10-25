@@ -1,4 +1,4 @@
-"""Kojak Street next-generation package."""
+"""Kocak Markets package (stable kojakstreet import namespace)."""
 
 __all__ = ["__version__"]
 

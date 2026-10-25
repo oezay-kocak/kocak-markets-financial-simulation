@@ -1,10 +1,24 @@
-# Kojak Street — Case Study
+# Kocak Markets — Case Study
+
+**Financial & Economic Simulation | AI-Assisted Development**
 
 **Özay Kocak · Banking, product thinking and AI-assisted software development**
 
-Kojak Street began as a small stock-market game and became a working desktop simulation of an interconnected fictional economy. This case study describes how I translated a broad idea into requirements, investigated problems, evaluated trade-offs and brought the current portfolio scope to feature freeze.
+Kocak Markets began as a small stock-market game and became a working desktop simulation of an interconnected fictional economy. This case study describes how I translated a broad idea into requirements, investigated problems, evaluated trade-offs and brought the current portfolio scope to feature freeze.
 
 For the product overview and installation, see the [README](../README.md). The [verification record](portfolio-closeout-2026-10-08.md) links the detailed engineering evidence.
+
+The project was previously called Kojak Street. Kocak Markets is the public name of the same V1 foundation; the rename does not introduce a new simulation or change the economic model. Dated engineering reports retain their historical titles. The [rename report](rename-report-2026-10-25.md) records the later presentation changes and their checks.
+
+## What this work demonstrates
+
+| Area | My contribution | Reviewable example |
+| --- | --- | --- |
+| Banking knowledge | Translate financial concepts into explicit model relationships and limits | Credit instruments, portfolio accounting and the retail-investor boundary |
+| Business analysis | Define behavior, investigate causes, compare options and make acceptance decisions | End-to-end latency investigation and rejection of speculative precomputation |
+| AI-assisted development | Direct implementation tasks, challenge plausible outputs and require evidence | Exact continuation checks, documented failed approaches and scope gates |
+
+These examples demonstrate work on a personal simulation project. They do not imply professional software-engineering employment or production banking deployment. AI assistance describes how the software was developed; it is not a claim that an AI agent controls the economy or gives investment advice.
 
 ## Context and initial idea
 
@@ -108,7 +122,7 @@ Testing combined small behavioral checks with broader comparison runs. Exact com
 
 Evidence includes 365-day runs, 5/20/50-year Established coarse-history comparisons with 365 daily burn-in steps, multi-seed initialization, genuine older-save compatibility, player-action isolation, Save/Load continuation, journal replay, crash recovery and real live-process UI navigation.
 
-The final full run collected 732 cases: 731 passed and one failed because an older UI test expected four country tabs. The delivered product intentionally has five. That expectation was updated, including the exact tab titles, and all 12 cases in its module then passed. Hashes confirmed unchanged production and other test files. The verified aggregate is 732 cases; it is not presented as a second clean full run.
+The 8 October closeout's full run collected 732 cases: 731 passed and one failed because an older UI test expected four country tabs. The delivered product intentionally has five. That expectation was updated, including the exact tab titles, and all 12 cases in its module then passed. Hashes confirmed unchanged production and other test files. The verified aggregate is 732 cases; it is not presented as a second clean full run.
 
 Long-run checks validate the tested configurations, not every imaginable seed or a century of full daily economics. Reproducibility also depends on model/dependency versions. A save checkpoint and its analytical history store have separate responsibilities and must remain paired.
 
@@ -135,11 +149,11 @@ UI work made the user perspective concrete: a technically correct state is insuf
 
 AI assistance accelerated implementation, but its usefulness depended on the clarity of the task and the strength of verification. I learned to question plausible answers, define precise comparisons, preserve failure evidence and reject changes that did not meet the measured goal.
 
-Those habits connect naturally to business analysis: translating domain knowledge into requirements, breaking an interconnected system into understandable responsibilities, testing hypotheses, prioritizing improvements and explaining trade-offs to different audiences. Kojak Street gives me a concrete working product through which to demonstrate that process.
+Those habits connect naturally to business analysis: translating domain knowledge into requirements, breaking an interconnected system into understandable responsibilities, testing hypotheses, prioritizing improvements and explaining trade-offs to different audiences. Kocak Markets gives me a concrete working product through which to demonstrate that process.
 
 ## Final result
 
-Kojak Street is **Feature Complete / Feature Freeze for the current portfolio scope**. It provides an evolving fictional economy, an interactive financial terminal, portfolio accounting, three starting-world modes, society/politics views and persistent history.
+Kocak Markets is **Feature Complete / Feature Freeze for the current portfolio scope**. It provides an evolving fictional economy, an interactive financial terminal, portfolio accounting, three starting-world modes, society/politics views and persistent history.
 
 The result is a personal learning and portfolio project with working software and documented limits. Its value is the connection between banking knowledge, product ownership, AI-assisted implementation, measurement and validation.
 

@@ -1,2 +1,2 @@
-"""Application views for Kojak Street Pro."""
+"""Application views for Kocak Markets."""
 

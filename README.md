@@ -1,16 +1,35 @@
-# Kojak Street
+# Kocak Markets
 
-A working desktop simulation for exploring how economies, companies and financial markets interact—and managing a trading portfolio inside that fictional world.
+**Financial & Economic Simulation | AI-Assisted Development**
+
+A Python desktop simulation connecting macroeconomics, company fundamentals, production chains and financial markets in a fictional economy. Explore those relationships through an interactive terminal and manage a trading portfolio within the simulated world.
+
+**A portfolio project by Özay Kocak**, combining banking knowledge, requirements analysis and AI-assisted software development. AI tools supported the development process; the application does not offer an AI investment adviser, LLM-driven trading or real-market forecasts.
+
+[Case study](docs/project_background.md) · [Five-minute review](#a-five-minute-review) · [Run the application](#installation-and-first-run) · [Portfolio descriptions](docs/portfolio_profile.md)
 
 ![Markets: live quotes, company drivers, price history and trading controls](docs/assets/markets.png)
 
-## What is Kojak Street?
+## What is Kocak Markets?
 
-Kojak Street combines a financial terminal with an evolving economic world. Follow a country's inflation and interest rates, inspect a company's fundamentals and supply chain, compare financial instruments, and see how your positions develop over time. The application generates its own countries, companies, prices and events; it uses no live market feed.
+Kocak Markets combines a financial terminal with an evolving economic world. Follow a country's inflation and interest rates, inspect a company's fundamentals and supply chain, compare financial instruments, and see how your positions develop over time. The application generates its own countries, companies, prices and events; it uses no live market feed.
 
 The initial world contains **20 countries, 16 sectors and 1,280 companies**, plus **34 raw resources and 90 products/services**. Markets include equities, country and sector indices, funds/ETFs, FX, government and corporate bonds, crypto assets and derivatives. These are starting-world counts; companies and instruments can change during play.
 
 **Status: Feature Complete / Feature Freeze for the current portfolio scope.** The supported application is the Python/Qt desktop version. Start with the [installation instructions](#installation-and-first-run), or read the [case study](docs/project_background.md) for the development journey.
+
+Kocak Markets continues the existing V1 project, previously named **Kojak Street**. This is a presentation rename, with the existing simulation, save formats and technical history retained. Package version `0.2.0` is unchanged; it is separate from the V1 product baseline. Historical reports retain their original names and measurement dates.
+
+## A five-minute review
+
+| Perspective | What to inspect | Evidence |
+| --- | --- | --- |
+| Banking and financial analysis | Interest rates, credit, company fundamentals and portfolio exposure | [Product tour](docs/demo_scenarios.md), [model assumptions](docs/model_assumptions.md) |
+| Business analysis | Requirements, acceptance criteria, diagnosis and scope decisions | [Case study](docs/project_background.md) |
+| AI-assisted development | Human ownership, generated implementation, verification and rejected approaches | [Role and workflow](docs/project_background.md#my-role-and-the-development-workflow) |
+| Technical review | Runtime ownership, analytical history and save continuity | [Architecture](docs/architecture.md), [rename verification](docs/rename-report-2026-10-25.md) |
+
+For a quick review, inspect the screenshots, read the case study's role and performance sections, then use one guided demo scenario. The technical documents preserve implementation detail and known limitations for a deeper discussion.
 
 ## Why I built it
 
@@ -88,7 +107,7 @@ The [case study](docs/project_background.md#challenge-2-investigating-visible-st
 
 ## Reliability and saves
 
-The final implementation verified **732 test cases**: 731 passed in the full run; one stale four-tab expectation was corrected to the intended five-tab contract, and all 12 tests in that module then passed. Production code and the other tests were unchanged between those runs. This is an aggregate verified result, not a claim of a second clean full-suite run. Final publication checks also repaired Linux Qt setup and a pre-existing Python 3.11 string-syntax incompatibility, with unchanged display behavior and renewed UI/installation checks.
+The **25 October 2026** rename verification passed **all 732 existing tests** in one complete local run under Windows and Python 3.12.14. Additional checks passed for the real chooser/live-worker startup, all nine views, trading, Save/Load continuation and an installed wheel started outside the checkout. The [change and verification report](docs/rename-report-2026-10-25.md) records the environment, coverage and limits. Earlier test results and publication fixes remain documented in the [8 October closeout](docs/portfolio-closeout-2026-10-08.md).
 
 Validation includes seeded replay, exact world/RNG comparisons, 365-day runs, 5/20/50-year coarse-history checks with 365-day burn-in, multi-seed checks, Save/Load continuation, UI navigation, journal replay and actual subprocess crash probes. [Current verification and its limits](docs/portfolio-closeout-2026-10-08.md) distinguish these checks from historical counts and remote CI.
 
@@ -110,6 +129,8 @@ python -m venv .venv
 ```
 
 Alternatively launch the installed entry point: `.\.venv\Scripts\kojakstreet-qt.exe`. On Linux, use `.venv/bin/python` and `.venv/bin/kojakstreet-qt`.
+
+The distribution name `kojakstreet`, import namespace `src/kojakstreet`, launcher and command retain their technical names for compatibility. `KOJAKSTREET_DATA_DIR`, default storage paths, `spielstand.dat` and `kojakstreet.duckdb` are unchanged. The checkout folder and experimental frozen-build identity also remain unchanged. Public product branding is **Kocak Markets**; no repository rename is required to run it.
 
 Choose Genesis World, seed 1729, for a common starting baseline; choose Heterogeneous for immediate size diversity. Run through the first monthly report on the 15th, pause, open a company detail and place a small spot trade. Explore Macro → country → Society & Politics, Supply Chain and Portfolio. Dense tables may require scrolling on smaller displays. [Demo scenarios](docs/demo_scenarios.md) provide a short guided tour.
 

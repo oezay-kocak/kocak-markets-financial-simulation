@@ -1,6 +1,6 @@
 # Model Assumptions
 
-Kojak Street is a fictional financial-market simulation. The model is designed
+Kocak Markets is a fictional financial-market simulation. The model is designed
 for explainability, learning value and interactive behavior rather than real
 market calibration.
 

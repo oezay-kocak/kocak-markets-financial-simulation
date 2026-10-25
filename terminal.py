@@ -117,7 +117,7 @@ def cmd_neues_spiel_zufall():
         
     menu_root.destroy()
     starte_haupt_terminal()
-    messagebox.showinfo("Kojak Street", "🚀 Szenario erfolgreich generiert! Willkommen im Jahr 2000. Analysiere das Zins- und KGV-Umfeld der Länder!")
+    messagebox.showinfo("Kocak Markets", "🚀 Szenario erfolgreich generiert! Willkommen im Jahr 2000. Analysiere das Zins- und KGV-Umfeld der Länder!")
 
 def cmd_spiel_laden():
     global menu_root
@@ -131,7 +131,7 @@ def cmd_spiel_laden():
 
 if __name__ == "__main__":
     menu_root = tk.Tk()
-    menu_root.title("Kojak Street - Start-Zentrale")
+    menu_root.title("Kocak Markets - Start-Zentrale")
     menu_root.geometry("500x500")
     menu_root.configure(bg=layout.BG_MAIN)
     
@@ -141,7 +141,7 @@ if __name__ == "__main__":
     frame_box = tk.Frame(menu_root, bg=layout.BG_PANEL, highlightbackground=layout.COLOR_BORDER, highlightthickness=1)
     frame_box.place(relx=0.5, rely=0.5, anchor="center", width=410, height=400)
     
-    lbl_title = tk.Label(frame_box, text="KOJAK STREET", font=(layout.FONT_MONO, 26, "bold"), fg=layout.COLOR_PRIMARY, bg=layout.BG_PANEL)
+    lbl_title = tk.Label(frame_box, text="Kocak Markets", font=(layout.FONT_MONO, 26, "bold"), fg=layout.COLOR_PRIMARY, bg=layout.BG_PANEL)
     lbl_title.pack(pady=(30, 5))
     tk.Label(frame_box, text="FINANCIAL TERMINAL SIMULATION", font=(layout.FONT_UI, 8, "bold"), fg=layout.COLOR_TEXT_MUTED, bg=layout.BG_PANEL).pack(pady=(0, 25))
     
@@ -169,7 +169,7 @@ def zeige_hauptmenue():
         # Falls das Hauptmenü komplett geschlossen wurde, neu erstellen
         global lbl_title # Damit lbl_title für die Initialisierung vorhanden ist
         menu_root = tk.Tk()
-        menu_root.title("Kojak Street - Start-Zentrale")
+        menu_root.title("Kocak Markets - Start-Zentrale")
         menu_root.geometry("500x500")
         menu_root.configure(bg=layout.BG_MAIN)
         
@@ -179,7 +179,7 @@ def zeige_hauptmenue():
         frame_box = tk.Frame(menu_root, bg=layout.BG_PANEL, highlightbackground=layout.COLOR_BORDER, highlightthickness=1)
         frame_box.place(relx=0.5, rely=0.5, anchor="center", width=410, height=400)
         
-        lbl_title = tk.Label(frame_box, text="KOJAK STREET", font=(layout.FONT_MONO, 26, "bold"), fg=layout.COLOR_PRIMARY, bg=layout.BG_PANEL)
+        lbl_title = tk.Label(frame_box, text="Kocak Markets", font=(layout.FONT_MONO, 26, "bold"), fg=layout.COLOR_PRIMARY, bg=layout.BG_PANEL)
         lbl_title.pack(pady=(30, 5))
         tk.Label(frame_box, text="FINANCIAL TERMINAL SIMULATION", font=(layout.FONT_UI, 8, "bold"), fg=layout.COLOR_TEXT_MUTED, bg=layout.BG_PANEL).pack(pady=(0, 25))
         

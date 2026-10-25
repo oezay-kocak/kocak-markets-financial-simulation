@@ -89,7 +89,7 @@ def baue_das_interface(pause_cmd, trade_cmd, anl_cmd, kredit_cmd, chart_cmd, fx_
     global root, lbl_dat, lbl_cas, lbl_net, lbl_status_ticker, btn_pse, canvas_uhr, cb_global_waehrung, notebook_main, cb_guv_zeit
     
     root = tk.Tk()
-    root.title("Kojak Street Pro Terminal")
+    root.title("Kocak Markets")
     root.geometry("1220x820")
     root.minsize(1080, 720)
     root.configure(bg=BG_MAIN)
@@ -161,8 +161,8 @@ def baue_das_interface(pause_cmd, trade_cmd, anl_cmd, kredit_cmd, chart_cmd, fx_
     brand_frame = tk.Frame(top_navbar, bg=BG_PANEL)
     brand_frame.pack(side="left", fill="y")
     
-    tk.Label(brand_frame, text="KOJAK STREET", font=(FONT_MONO, 19, "bold"), fg=COLOR_PRIMARY, bg=BG_PANEL).pack(anchor="w")
-    tk.Label(brand_frame, text="GLOBAL MARKET SIMULATION", font=(FONT_UI, 8, "bold"), fg=COLOR_TEXT_MUTED, bg=BG_PANEL).pack(anchor="w", pady=(0, 8))
+    tk.Label(brand_frame, text="Kocak Markets", font=(FONT_MONO, 19, "bold"), fg=COLOR_PRIMARY, bg=BG_PANEL).pack(anchor="w")
+    tk.Label(brand_frame, text="Financial & Economic Simulation\nAI-Assisted Development", justify="left", font=(FONT_UI, 8, "bold"), fg=COLOR_TEXT_MUTED, bg=BG_PANEL).pack(anchor="w", pady=(0, 8))
     
     lbl_dat = tk.Label(brand_frame, text="", font=(FONT_MONO, 10, "bold"), fg=COLOR_TEXT_MAIN, bg=BG_PANEL)
     lbl_dat.pack(side="top", anchor="w")

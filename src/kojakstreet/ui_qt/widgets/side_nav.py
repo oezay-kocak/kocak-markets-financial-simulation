@@ -1,4 +1,4 @@
-"""Side navigation for the Kojak Street Pro shell."""
+"""Side navigation for the Kocak Markets shell."""
 
 from __future__ import annotations
 

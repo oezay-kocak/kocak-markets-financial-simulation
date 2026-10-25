@@ -1,6 +1,8 @@
-# Architecture
+# Kocak Markets — Architecture
 
 The supported application is the package-based Python/Qt desktop runtime. Root modules `daten.py` and `speicher.py` remain active compatibility boundaries; the older Tkinter entry point is not the supported release path.
+
+The public project name is Kocak Markets. The existing V1 model and `kojakstreet` package, command, checkpoint and database identifiers remain unchanged. Display branding uses Qt's `applicationDisplayName`; `applicationName` is left unchanged because Qt uses it to resolve existing storage locations. See the [rename report](rename-report-2026-10-25.md) for the compatibility decisions and verification.
 
 Normal startup opens the world chooser through `kojakstreet_qt_launcher.py` or the installed `kojakstreet-qt` command. A bootstrap runtime initializes the chosen world, then `LiveSimulationProcess` hands its checkpoint/history to `live_worker.py`. The live process owns one authoritative mutable world. Qt owns projections, table models and bounded chart caches.
 

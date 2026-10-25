@@ -5,6 +5,7 @@ only six complete-window images are saved to docs/assets.
 """
 from __future__ import annotations
 
+import argparse
 import hashlib
 import json
 import os
@@ -22,14 +23,21 @@ def main() -> None:
     from kojakstreet.ui_qt.app import APP_STYLESHEET, KojakStreetWindow
 
     root = Path(__file__).resolve().parents[1]
-    evidence = root / ".cache/portfolio-closeout/captures"
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--evidence-dir", type=Path, default=root / ".cache/portfolio-closeout/captures"
+    )
+    args = parser.parse_args()
+    evidence = args.evidence_dir.resolve()
     evidence.mkdir(parents=True, exist_ok=True)
     assets = root / "docs/assets"
     assets.mkdir(parents=True, exist_ok=True)
     app = QApplication([])
     app.setStyleSheet(APP_STYLESHEET)
-    for font in ("segoeui.ttf", "segoeuib.ttf", "consola.ttf"):
-        QFontDatabase.addApplicationFont("C:/Windows/Fonts/" + font)
+    windows_dir = os.environ.get("WINDIR")
+    if windows_dir:
+        for font in ("segoeui.ttf", "segoeuib.ttf", "consola.ttf"):
+            QFontDatabase.addApplicationFont(str(Path(windows_dir) / "Fonts" / font))
     rt = IntegratedRuntime(root, data_dir=evidence / "data",
                            world_config=WorldGenerationConfig(mode=WorldMode.HETEROGENEOUS, seed=1729))
     window = None
@@ -82,7 +90,8 @@ def main() -> None:
         window.set_active_view("portfolio")
         save("portfolio")
         assert digest() == before, "Documentation capture must not mutate world/player/RNG"
-        metadata = {"passed": True, "mode": "heterogeneous", "seed": 1729,
+        metadata = {"passed": True, "project": window.windowTitle(),
+                    "mode": "heterogeneous", "seed": 1729,
                     "real_daily_steps": 75, "date": rt.snapshot().date.isoformat(),
                     "initial_counts": counts, "country": country,
                     "world_player_rng_unchanged_by_capture": True,

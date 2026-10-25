@@ -1,5 +1,6 @@
 # -*- mode: python ; coding: utf-8 -*-
 # Experimental frozen build; source/wheel verification does not approve this EXE.
+# Kocak Markets keeps this historical build identity to preserve existing paths.
 
 
 a = Analysis(

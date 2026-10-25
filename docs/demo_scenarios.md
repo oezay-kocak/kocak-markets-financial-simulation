@@ -1,7 +1,6 @@
 # Demo Scenarios
 
-This document describes short review scenarios for Kojak Street Financial
-Simulation. They are designed for recruiters, finance teams and technical
+This document describes short review scenarios for Kocak Markets. They are designed for recruiters, finance teams and technical
 interviewers who want to understand the project without reading the full code
 base first.
 

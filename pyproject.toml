@@ -10,9 +10,20 @@ package-dir = {"" = ".", "kojakstreet" = "src/kojakstreet"}
 where = ["src"]
 
 [project]
+# Compatibility distribution ID; the public product name is Kocak Markets.
 name = "kojakstreet"
 version = "0.2.0"
-description = "A desktop financial-market simulation and analytics terminal built with PySide6."
+description = "Kocak Markets: Financial & Economic Simulation | AI-Assisted Development"
+keywords = [
+    "kocak-markets",
+    "financial-simulation",
+    "economics",
+    "banking",
+    "business-analysis",
+    "ai-assisted-development",
+    "pyside6",
+    "duckdb",
+]
 readme = "README.md"
 requires-python = ">=3.11"
 authors = [

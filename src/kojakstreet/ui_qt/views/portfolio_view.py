@@ -544,7 +544,7 @@ class PortfolioView(QFrame):
                 0,
                 EmptyState(
                     "No open positions",
-                    "Use the legacy app or future trading controls to build a portfolio.",
+                    "Use the trading controls in Markets to build a portfolio.",
                 ),
             )
         return panel

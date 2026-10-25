@@ -1,4 +1,4 @@
-"""Top KPI bar for the Kojak Street Pro shell."""
+"""Top KPI bar for Kocak Markets."""
 
 from __future__ import annotations
 
@@ -40,10 +40,11 @@ class TopBar(QFrame):
 
         brand_box = QVBoxLayout()
         brand_box.setSpacing(4)
-        brand = QLabel("KOJAK STREET PRO")
+        brand = QLabel("Kocak Markets")
         brand.setObjectName("BrandTitle")
         brand.setAlignment(Qt.AlignmentFlag.AlignLeft)
-        subtitle = QLabel("GLOBAL MARKET SIMULATION")
+        subtitle = QLabel("Financial & Economic Simulation\nAI-Assisted Development")
+        subtitle.setToolTip("Financial & Economic Simulation | AI-Assisted Development")
         subtitle.setObjectName("Muted")
         subtitle.setAlignment(Qt.AlignmentFlag.AlignLeft)
         brand_box.addWidget(brand)

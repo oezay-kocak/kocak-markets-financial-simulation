@@ -68,7 +68,7 @@ def oeffne_chart_fenster(event):
     if not layout.root: return
     
     chart_win = tk.Toplevel(layout.root)
-    chart_win.title(f"{t_str}-Chart: {name} | Kojak Street")
+    chart_win.title(f"{t_str}-Chart: {name} | Kocak Markets")
     chart_win.geometry("700x600") 
     chart_win.configure(bg=layout.BG_MAIN)
     chart_win.transient(layout.root)

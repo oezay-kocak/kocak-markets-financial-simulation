@@ -1,4 +1,4 @@
-"""Application entry point for the next-generation Kojak Street UI."""
+"""Application entry point for the Kocak Markets desktop UI."""
 
 from __future__ import annotations
 
@@ -166,7 +166,7 @@ class KojakStreetWindow(QMainWindow):
         self.views: dict[str, QWidget] = {"markets": self.markets_view}
         self._loaded_view_keys = {"markets"}
 
-        self.setWindowTitle("Kojak Street Pro")
+        self.setWindowTitle("Kocak Markets")
         self.resize(1360, 860)
 
         root = QWidget()
@@ -802,7 +802,9 @@ def _current_table_changed(changed_tables: frozenset[str] | set[str] | None, tab
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="Start the Kojak Street Pro PySide6 shell.")
+    parser = argparse.ArgumentParser(
+        description="Start Kocak Markets: Financial & Economic Simulation | AI-Assisted Development."
+    )
     parser.add_argument(
         "--smoke-test",
         action="store_true",
@@ -838,6 +840,8 @@ def main(argv: list[str] | None = None) -> int:
         return run(args.project_root.resolve(), args.data_dir.resolve(), args.bootstrap.resolve())
 
     app = QApplication(sys.argv)
+    # Display branding must not change applicationName: Qt uses it in data paths.
+    app.setApplicationDisplayName("Kocak Markets")
     app.setStyleSheet(APP_STYLESHEET)
     from PySide6.QtCore import QStandardPaths
     data_dir = Path(os.environ.get("KOJAKSTREET_DATA_DIR", str(Path(QStandardPaths.writableLocation(QStandardPaths.StandardLocation.AppLocalDataLocation)) / "KojakStreet")))

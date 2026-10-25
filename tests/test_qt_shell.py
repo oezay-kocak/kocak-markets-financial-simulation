@@ -79,7 +79,7 @@ def test_qt_shell_can_render_legacy_market_snapshot() -> None:
     table = window.findChild(QTableView, "MarketTable")
 
     assert app is not None
-    assert window.windowTitle() == "Kojak Street Pro"
+    assert window.windowTitle() == "Kocak Markets"
     assert table is not None
     assert window.markets_view.proxy_model.rowCount() == 160
 
