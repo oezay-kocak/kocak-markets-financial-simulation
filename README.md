@@ -1,4 +1,12 @@
-# Kocak Markets
+# Kocak Markets 2
+
+Kocak Markets 2 is a Windows desktop simulation of a fictional economy and its financial markets. It uses Rust, Tauri, and React with TypeScript. Explore company fundamentals, track simulated prices, and manage a portfolio as the economy evolves.
+
+[V2 overview](v2/README.md) · [RC2 release notes](v2/RELEASE-NOTES.md) · [Windows build instructions](v2/BUILD-WINDOWS.md)
+
+The V2 application code is proprietary and available for inspection. Third-party components retain their own terms. The historical V1 Python edition below is covered by the [V1 MIT License](LICENSE).
+
+## Kocak Markets V1 — Historical Python edition
 
 **Financial & Economic Simulation | AI-Assisted Development**
 
@@ -6,15 +14,9 @@ A Python desktop simulation connecting macroeconomics, company fundamentals, pro
 
 **A portfolio project by Özay Kocak**, combining banking knowledge, requirements analysis and AI-assisted software development. AI tools supported the development process; the application does not offer an AI investment adviser, LLM-driven trading or real-market forecasts.
 
-[Case study](docs/project_background.md) · [Five-minute review](#a-five-minute-review) · [Run the application](#installation-and-first-run) · [Portfolio descriptions](docs/portfolio_profile.md)
+[V1 case study](docs/project_background.md) · [V1 five-minute review](#a-five-minute-review) · [Run V1 (Python)](#installation-and-first-run) · [V1 portfolio descriptions](docs/portfolio_profile.md)
 
 ![Markets: live quotes, company drivers, price history and trading controls](docs/assets/markets.png)
-
-## Project versions
-
-[Kocak Markets 2](v2/README.md) is the Windows desktop edition built with Rust, Tauri and React. [Windows build instructions](v2/BUILD-WINDOWS.md) and [RC2 changes](v2/RELEASE-NOTES.md) accompany the V2 source.
-
-The historical Python edition remains available below. Its MIT license applies to V1. V2 application code is proprietary and available for inspection. Individual third-party components retain their own terms.
 
 ## What is Kocak Markets?
 
