@@ -4,9 +4,19 @@ Kocak Markets 2 is a Windows desktop simulation of a fictional economy and its f
 
 [V2 overview](v2/README.md) · [V2 portfolio case study](v2/CASE-STUDY.md) · [RC2 release notes](v2/RELEASE-NOTES.md) · [Windows build instructions](v2/BUILD-WINDOWS.md)
 
+### What V2 adds
+
+- **A larger generated economy.** One verified Young World had 170 countries and 6,825 companies. The company count depends on the generated world.
+- **Hourly market sessions.** A shared UTC clock advances one hour at a time or to the next day. National markets apply their own modeled opening hours using fixed exchange offsets.
+- **Several views of one economy.** Compare a company's revenue, cash flow and debt with its price history, then follow production and supply in the supply workspace and country indicators in the macro views.
+- **History across refresh and save/load.** Charts track the selected instrument as the world advances. In the RC2 check, ARS/GD survived two hourly refreshes and a new process loaded the saved world at step 26.
+
+
 The V2 application code is proprietary and available for inspection. Third-party components retain their own terms. The historical [V1 Python edition](https://github.com/oezay-kocak/kocak-markets-financial-simulation/tree/b3d58e4478c3ece5121f86a86aee3d51eb5f5c80) described below is covered by the [V1 MIT License](LICENSE).
 
 ## Kocak Markets V1 — Historical Python edition
+
+_The screenshots in this section show the historical V1 Python application._
 
 **Financial & Economic Simulation | AI-Assisted Development**
 
@@ -16,7 +26,7 @@ A Python desktop simulation connecting macroeconomics, company fundamentals, pro
 
 [V1 case study](docs/project_background.md) · [V1 five-minute review](#a-five-minute-review) · [Run V1 (Python)](#installation-and-first-run) · [V1 portfolio descriptions](docs/portfolio_profile.md)
 
-![Markets: live quotes, company drivers, price history and trading controls](docs/assets/markets.png)
+![Historical V1 screenshot — Markets: live quotes, company drivers, price history and trading controls](docs/assets/markets.png)
 
 ## What is Kocak Markets?
 
@@ -79,13 +89,13 @@ All six documentation images come from the current application: Heterogeneous Wo
 
 | Company fundamentals | Country history |
 | --- | --- |
-| ![Company price, fundamentals and credit information](docs/assets/company-detail.png) | ![Country macroeconomic charts](docs/assets/country.png) |
+| ![Historical V1 screenshot — Company price, fundamentals and credit information](docs/assets/company-detail.png) | ![Historical V1 screenshot — Country macroeconomic charts](docs/assets/country.png) |
 
-![Society and Politics: demographics, workforce coverage, government and initial mandates](docs/assets/society-politics.png)
+![Historical V1 screenshot — Society and Politics: demographics, workforce coverage, government and initial mandates](docs/assets/society-politics.png)
 
 | Production and supply chains | Portfolio and exposure |
 | --- | --- |
-| ![Resource production, demand, inventories and pressure](docs/assets/supply-chain.png) | ![A real spot holding with valuation and PnL](docs/assets/portfolio.png) |
+| ![Historical V1 screenshot — Resource production, demand, inventories and pressure](docs/assets/supply-chain.png) | ![Historical V1 screenshot — A real spot holding with valuation and PnL](docs/assets/portfolio.png) |
 
 ## How it works
 
