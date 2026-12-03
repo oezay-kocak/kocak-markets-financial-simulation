@@ -1136,3 +1136,55 @@
   width: 100%;
   min-width: 0;
 }
+
+/* The instrument chart is a persistent pane of the market directory. */
+.midnight.v1-terminal .forex-directory.has-preview {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+.midnight.v1-terminal .investor-panel > .market-terminal:not(.analysis-expanded) {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+.midnight.v1-terminal .asset-sheet[data-broker-sheet="preview"] .asset-preview .preview-chart {
+  flex: 0 0 auto;
+  width: 100%;
+  height: clamp(220px, 34vh, 380px);
+  min-height: 220px;
+}
+@media (max-width: 980px) {
+  .midnight.v1-terminal .forex-directory.has-preview {
+    display: flex;
+    flex-direction: column;
+  }
+  .midnight.v1-terminal .forex-directory.has-preview > .secondary-detail,
+  .midnight.v1-terminal .forex-directory.has-preview > .forex-list {
+    width: 100%;
+  }
+  .midnight.v1-terminal .investor-panel > .market-terminal:not(.analysis-expanded) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.midnight.v1-terminal .forex-directory.has-preview .secondary-toolbar {
+  flex-wrap: wrap;
+}
+.midnight.v1-terminal .forex-directory.has-preview .secondary-filters {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  flex: 1 1 260px;
+  min-width: 0;
+}
+.midnight.v1-terminal .forex-directory.has-preview .secondary-filters :is(input, select) {
+  width: 100%;
+  min-width: 0;
+}
+@media (max-width: 980px) {
+  .midnight.v1-terminal .finance-markets > .market-terminal:not(.analysis-expanded) .instrument-rail {
+    grid-column: 1;
+    grid-row: 3;
+  }
+  .midnight.v1-terminal .finance-markets > .market-terminal:not(.analysis-expanded) .markets-table {
+    grid-row: 4;
+  }
+  .midnight.v1-terminal .finance-markets > .market-terminal:not(.analysis-expanded) .pagination {
+    grid-row: 5;
+  }
+}

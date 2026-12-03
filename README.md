@@ -6,15 +6,15 @@ Kocak Markets 2 is a Windows desktop simulation of a fictional economy and its f
 
 ### Kocak Markets 2 screenshots
 
-Captured from the RC2 application views in a hidden WebView2 test run using a fresh synthetic Young World. Select an image to open it at full size.
+Captured in hidden WebView2 test runs using fresh synthetic Young Worlds. The Stocks and Forex images show the updated overview charts. Select an image to open it at full size.
 
 [![Stocks workspace with a simulated equity list and selected quote and chart](v2/screenshots/equity.png)](v2/screenshots/equity.png)
 
-**Stocks.** Compare simulated equity quotes and inspect the selected company's chart, market cap and rating.
+**Stocks.** Compare simulated equity quotes alongside the selected company's full-height chart, market cap and rating.
 
 [![FX workspace filtered to ARS and GD with the ARS/GD hourly price chart](v2/screenshots/fx.png)](v2/screenshots/fx.png)
 
-**Forex.** ARS/GD shows hourly simulated prices after advancing the world.
+**Forex.** ARS/GD shows hourly simulated prices in a permanent chart pane after advancing the world.
 
 [![Macro world overview showing simulated GDP, policy rates and inflation assumptions](v2/screenshots/macro.png)](v2/screenshots/macro.png)
 
