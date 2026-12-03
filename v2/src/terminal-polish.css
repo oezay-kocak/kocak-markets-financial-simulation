@@ -1,0 +1,156 @@
+.midnight.v1-terminal {
+  --terminal-display: "Bahnschrift", "Segoe UI", system-ui, sans-serif;
+  --surface: #101620;
+  --surface-raised: #151e2b;
+  --border: #2e3b4e;
+  --muted: #a2b0c4;
+  --terminal-rule: #202a38;
+  --terminal-hover: #192536;
+  --terminal-selected: #1b2a40;
+  --terminal-accent: #91b8ff;
+  background: #0b1018;
+  color: #e6edf7;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+.midnight.v1-terminal .shell-bar {
+  background: transparent;
+  border-color: var(--terminal-rule);
+}
+
+.midnight.v1-terminal :is(.shell-cash, .preview-quote, .brief-chart-quote, .instrument-price) strong {
+  font-variant-numeric: tabular-nums;
+  font-weight: 650;
+  letter-spacing: -.025em;
+}
+
+.midnight.v1-terminal :is(.shell-bar .brand, .workspace-heading h2, .instrument-heading h3, .country-identity h3, .supply-hero h3) {
+  font-family: var(--terminal-display);
+  font-weight: 600;
+  line-height: 1.14;
+  letter-spacing: -.025em;
+}
+
+.midnight.v1-terminal .workspace-heading h2 { font-size: clamp(24px, 1.5vw, 28px); }
+.midnight.v1-terminal .workspace-heading .market-session { font-size: 12px; }
+.midnight.v1-terminal .nav-caption { font-size: 10px; letter-spacing: .075em; color: var(--muted); }
+.midnight.v1-terminal .side-nav { background: #111923; }
+.midnight.v1-terminal .side-nav button { color: #b8c6d9; }
+.midnight.v1-terminal .side-nav button:not(:disabled):hover { background: var(--terminal-hover); }
+.midnight.v1-terminal .side-nav button[aria-pressed="true"] {
+  background: var(--terminal-selected);
+  box-shadow: inset 2px 0 var(--terminal-accent);
+  color: #f0f5fd;
+}
+
+.midnight.v1-terminal .ticker-tape { background: var(--surface); }
+.midnight.v1-terminal :is(.terminal-search, .shell-file-actions button, .shell-controls button:not(.run-control)) {
+  border-color: var(--border);
+}
+
+.midnight.v1-terminal :is(.panel-title h3, .holdings-heading h3, .directory-heading h3, .agenda-heading h3, .brief-stocks h3) {
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: -.012em;
+}
+
+.midnight.v1-terminal :is(.panel-title, .holdings-heading, .directory-heading, .agenda-heading,
+  .investor-panel > .asset-class-tabs:not([hidden]), .section-tabs, .instrument-main > .finance-tabs) {
+  border-bottom-color: var(--terminal-rule);
+}
+
+.midnight.v1-terminal :is(.asset-class-tabs, .section-tabs) > button { font-weight: 500; }
+.midnight.v1-terminal :is(.asset-class-tabs, .section-tabs) > button:is([aria-selected="true"], [aria-pressed="true"]) {
+  border-bottom-color: var(--terminal-accent);
+  color: #f0f5fd;
+  font-weight: 600;
+}
+
+.midnight.v1-terminal :is(.table-scroll, .news-feed) {
+  background-color: var(--surface);
+  border-color: var(--terminal-rule);
+  scrollbar-color: #48586d var(--surface);
+}
+
+.midnight.v1-terminal :is(.table-scroll, .news-table) :is(th, td) { border-bottom-color: var(--terminal-rule); }
+.midnight.v1-terminal :is(.table-scroll, .news-table) thead th {
+  background: var(--surface-raised);
+  color: #afbdd1;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.midnight.v1-terminal .table-scroll caption {
+  background: var(--surface-raised);
+  color: var(--muted);
+}
+
+.midnight.v1-terminal :is(.table-scroll, .news-table) tbody tr:hover { background: var(--terminal-hover); }
+.midnight.v1-terminal :is(.table-scroll, .news-table) tbody tr[aria-selected="true"] { background: var(--terminal-selected); }
+.midnight.v1-terminal .markets-table tbody tr[aria-selected="true"] th { box-shadow: inset 2px 0 var(--terminal-accent); }
+
+.midnight.v1-terminal :is(.pagination, .pager) button:disabled {
+  background: var(--surface);
+  border-color: var(--terminal-rule);
+  color: var(--muted);
+  opacity: .65;
+}
+
+.midnight.v1-terminal .market-brief {
+  --brief-edge: var(--terminal-rule);
+  --brief-muted: var(--muted);
+  --brief-accent: var(--terminal-accent);
+  --brief-highlight: var(--terminal-selected);
+}
+
+.midnight.v1-terminal .brief-benchmarks {
+  background: var(--surface-raised);
+  border-color: transparent;
+  border-radius: 9px;
+}
+
+.midnight.v1-terminal .brief-benchmark-group + .brief-benchmark-group { border-left-color: #2a3546; }
+.midnight.v1-terminal .brief-benchmark-group h3 { color: #c1cee0; font-weight: 600; }
+.midnight.v1-terminal .brief-chart-heading h3 { font-family: var(--terminal-display); font-weight: 600; }
+.midnight.v1-terminal .brief-chart-quote strong { font-size: clamp(24px, 2vw, 32px); }
+.midnight.v1-terminal .brief-chart-tools { border-top-color: transparent; }
+
+.midnight.v1-terminal :is(
+  .market-terminal .instrument-rail, .calendar-inspector, .news-workspace .news-detail,
+  .portfolio-performance, .portfolio-balance, .economy-context, .supply-countries, .trade-routes,
+  .trade-map-card, .trade-toolbar, .financing-ticket
+) {
+  background: var(--surface-raised);
+  border-color: transparent;
+  border-radius: 9px;
+}
+
+.midnight.v1-terminal .secondary-terminal .instrument-rail { background: transparent; }
+.midnight.v1-terminal .market-terminal :is(.preview-facts > div, .order-ticket, .instrument-fundamentals) {
+  border-color: var(--terminal-rule);
+}
+
+.midnight.v1-terminal :is(
+  .country-key-metrics .world-counts, .country-tab-body .world-counts, .portfolio-kpis,
+  .financial-metrics, .economy-kpis, .supply-detail-kpis, .country-headlines .world-counts
+) > :is(article, button) {
+  background: var(--surface-raised);
+  border-color: transparent;
+  border-radius: 8px;
+}
+
+.midnight.v1-terminal .economy-kpis > button:where(:not(:disabled)):hover { background: var(--terminal-hover); }
+
+.midnight.v1-terminal :is(.country-chart-grid, .supply-history-grid) > article {
+  background: #141c28;
+  border-color: transparent;
+  border-radius: 8px;
+}
+
+.midnight.v1-terminal :is(.country-households, .country-politics, .property-markets > article, .country-sovereign > section) {
+  border-color: var(--terminal-rule);
+}
+
+.midnight.v1-terminal :is(.chart-hint, .preview-placeholder, .chart-observation-note, .market-load-state) {
+  color: var(--muted);
+}

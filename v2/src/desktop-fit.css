@@ -1,0 +1,431 @@
+.midnight.v1-terminal thead th[aria-sort] > button,
+.midnight.v1-terminal .markets-table .directory-instrument > button {
+  padding: 1px 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: inherit;
+  text-align: inherit;
+}
+
+.midnight.v1-terminal thead th[aria-sort] > button:is(:hover, :focus-visible),
+.midnight.v1-terminal .markets-table .directory-instrument > button:is(:hover, :focus-visible) {
+  color: #c3dcff;
+  text-decoration: underline;
+}
+
+.midnight.v1-terminal thead th[aria-sort] > button:focus-visible {
+  outline: 1px solid #8cbaff;
+  outline-offset: 3px;
+}
+
+.midnight.v1-terminal .markets-table thead th[aria-sort] > button::after { content: none; }
+
+.midnight.v1-terminal .bond-mode { margin: 0 20px 10px; }
+
+@media (min-width: 1400px) and (min-height: 900px) {
+  .midnight.v1-terminal .workspace-page { overflow: hidden; scrollbar-gutter: auto; }
+  .midnight.v1-terminal .workspace-page > div:not([hidden]) { height: 100%; min-height: 0; }
+  .midnight.v1-terminal .workspace-page > div > section {
+    box-sizing: border-box;
+    height: 100%;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .midnight.v1-terminal .workspace-page > div > section > * { flex-shrink: 0; }
+
+  .midnight.v1-terminal :is(
+    .investor-panel > div:not([hidden]):has(> :is(.market-brief, .forex-workspace, .bond-screen)),
+    .bond-screen > div:not([hidden]), .bond-screen, .market-brief,
+    .bond-workspace, .forex-list, .bond-directory,
+    .country-directory, .country-detail, .economy-indicators, .supply-directory,
+    .news-workspace > [role="tabpanel"]:not([hidden]), #news-calendar > div:not([hidden]),
+    .news-feed-pane, .calendar-workspace, .calendar-agenda, .trade-map-card, .trade-routes,
+    .portfolio-holdings
+  ) {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 0;
+  }
+
+  .midnight.v1-terminal :is(
+    .forex-table, .bond-table, .country-table, .economy-indicators > .table-scroll,
+    .supply-table, .calendar-table, .news-feed, .trade-route-list
+  ) {
+    flex: 1;
+    height: auto;
+    min-height: 0;
+    max-height: none;
+    overflow: auto;
+    scrollbar-width: thin;
+  }
+
+  .midnight.v1-terminal :is(
+    .market-brief, .forex-workspace, .bond-workspace, .forex-list, .bond-directory,
+    .country-directory, .country-detail, .supply-directory, .news-feed-pane, .calendar-agenda
+  ) > :is(header, .finance-tabs, .settings, .secondary-toolbar, .supply-toolbar, .pagination, .table-hint) {
+    flex: none;
+  }
+
+  .midnight.v1-terminal .brief-workspace {
+    flex: 1;
+    min-height: 0;
+    align-items: stretch;
+  }
+
+  .midnight.v1-terminal .brief-chart { display: flex; flex-direction: column; min-height: 0; }
+  .midnight.v1-terminal .market-brief .history-chart { flex: 1; min-height: 0; height: auto; }
+  .midnight.v1-terminal .brief-stocks { min-height: 0; overflow: auto; }
+
+  .midnight.v1-terminal .investor-panel > .market-terminal:not([hidden]) { flex: 1; min-height: 0; }
+  .midnight.v1-terminal .investor-panel > .market-terminal:not(.analysis-expanded) {
+    grid-template-columns: minmax(0, 55fr) minmax(0, 45fr);
+  }
+
+  .midnight.v1-terminal .market-list > .markets-table {
+    align-self: stretch;
+    height: auto;
+    min-height: 0;
+  }
+
+  .midnight.v1-terminal .investor-panel > .market-terminal:not(.analysis-expanded) .instrument-rail {
+    align-self: stretch;
+    min-height: 0;
+    max-height: none;
+  }
+
+  .midnight.v1-terminal .investor-panel > .market-terminal:not(.analysis-expanded) .asset-preview {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 0;
+  }
+
+  .midnight.v1-terminal .investor-panel > .market-terminal:not(.analysis-expanded) .preview-chart {
+    height: auto;
+    min-height: 170px;
+    flex: 1;
+  }
+
+  .midnight.v1-terminal .investor-panel > .market-terminal.analysis-expanded {
+    grid-template-columns: minmax(0, 1fr) minmax(340px, 30%);
+    grid-template-rows: minmax(0, 1fr);
+    align-items: stretch;
+  }
+
+  .midnight.v1-terminal .investor-panel > .market-terminal.analysis-expanded .instrument-main {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+  }
+
+  .midnight.v1-terminal .investor-panel > .market-terminal.analysis-expanded .instrument-rail {
+    align-self: stretch;
+    min-height: 0;
+    max-height: none;
+  }
+
+  .midnight.v1-terminal .investor-panel > .market-terminal.analysis-expanded :is(
+    .instrument-detail-body:has(> .instrument-chart-region), .instrument-chart-region
+  ) {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 0;
+  }
+
+  .midnight.v1-terminal .investor-panel > .market-terminal.analysis-expanded .instrument-chart-region > * {
+    flex-shrink: 0;
+  }
+
+  .midnight.v1-terminal .investor-panel > .market-terminal.analysis-expanded .history-chart {
+    flex: 1;
+    height: auto;
+    min-height: 230px;
+  }
+
+  .midnight.v1-terminal :is(.forex-workspace, .forex-directory) {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 0;
+  }
+
+  .midnight.v1-terminal .forex-directory.has-preview {
+    display: grid;
+    align-items: stretch;
+    grid-template-rows: minmax(0, 1fr);
+  }
+  .midnight.v1-terminal .forex-workspace.detail-open .forex-directory { display: flex; }
+  .midnight.v1-terminal :is(.secondary-detail, .bond-screen .financing-ticket) {
+    flex: 1;
+    min-height: 0;
+  }
+
+  .midnight.v1-terminal .portfolio-content {
+    flex: 1;
+    min-height: 0;
+    grid-template-rows: auto minmax(0, 1fr);
+    align-items: stretch;
+  }
+
+  .midnight.v1-terminal .portfolio-content.holding-selected { grid-template-rows: minmax(0, 1fr); }
+  .midnight.v1-terminal :is(.portfolio-overview, .portfolio-detail) { min-height: 0; }
+
+  .midnight.v1-terminal :is(.economy-analysis, .supply-detail, .news-content, .calendar-terminal, .trade-terminal) {
+    flex: 1;
+    min-height: 0;
+  }
+
+  .midnight.v1-terminal :is(.economy-analysis, .supply-detail, .calendar-inspector, .news-detail) {
+    max-height: none;
+    overflow: visible;
+  }
+
+  .midnight.v1-terminal .news-content { align-items: stretch; grid-template-rows: minmax(0, 1fr); }
+  .midnight.v1-terminal .calendar-embedded .calendar-terminal {
+    align-items: stretch;
+    grid-template-columns: minmax(0, 7fr) minmax(0, 4fr);
+    grid-template-rows: minmax(0, 1fr);
+  }
+
+  .midnight.v1-terminal .calendar-embedded :is(.calendar-inspector, .calendar-history) {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+  }
+
+  .midnight.v1-terminal .calendar-embedded .calendar-inspector > :not(.calendar-history) { flex: none; }
+  .midnight.v1-terminal .calendar-embedded .calendar-history > .history-chart { min-height: 0; }
+  .midnight.v1-terminal .calendar-embedded .calendar-history > .empty { padding: 0; }
+
+  .midnight.v1-terminal .trade-terminal {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(320px, 29%);
+    grid-template-rows: minmax(0, 1fr);
+    align-items: stretch;
+    gap: 14px;
+  }
+
+  .midnight.v1-terminal .trade-terminal .trade-chart { flex: 1; height: auto; min-height: 0; }
+  .midnight.v1-terminal .trade-routes { margin-top: 0; max-height: none; overflow: hidden; }
+  .midnight.v1-terminal .trade-country-data .table-scroll {
+    height: min(26dvh, 270px);
+    overflow: auto;
+  }
+
+  /* Only the lists within a detail view may scroll. Headers and controls
+     keep their natural height and charts use the space left by those rows. */
+  .midnight.v1-terminal :is(
+    .country-tab-body, .country-banking, .country-energy, .country-property,
+    .instrument-detail-body, .portfolio-tab-body, .portfolio-detail, .portfolio-activity,
+    .secondary-detail, .secondary-terminal, .economy-chart, .supply-detail, .supply-history, .supply-countries
+  ) {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 0;
+  }
+
+  .midnight.v1-terminal :is(.country-banking, .country-energy, .country-property, .portfolio-activity) > :not(.table-scroll) {
+    flex-shrink: 0;
+  }
+
+  .midnight.v1-terminal :is(.country-tab-body, .portfolio-tab-body, .instrument-detail-body, .country-banking, .portfolio-activity) > .table-scroll {
+    flex: 1;
+    min-height: 0;
+    max-height: none;
+    overflow: auto;
+  }
+
+  .midnight.v1-terminal :is(.country-tab-body, .portfolio-tab-body, .instrument-detail-body) .table-scroll thead {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+  }
+
+  .midnight.v1-terminal .country-panel:has(.country-tab-body) > .workspace-heading { display: none; }
+  .midnight.v1-terminal .country-panel > :is(.country-navigation, .country-hero, .country-key-metrics, .country-tabs, .country-tab-body) {
+    margin-inline: 20px;
+  }
+
+  .midnight.v1-terminal .country-panel > .country-navigation { margin-top: 12px; }
+  .midnight.v1-terminal .country-hero { padding: 6px 0 12px; margin-bottom: 10px; }
+  .midnight.v1-terminal .country-key-metrics .world-counts { margin: 0 0 8px; }
+  .midnight.v1-terminal .country-key-metrics .world-counts article { padding: 10px 13px; }
+  .midnight.v1-terminal .country-key-metrics .world-counts strong { margin: 4px 0; }
+  .midnight.v1-terminal .country-tabs { flex: none; margin-top: 4px; }
+  .midnight.v1-terminal .country-tab-body { gap: 8px; }
+  .midnight.v1-terminal .country-tab-body > :is(button, .settings) { align-self: flex-start; flex: none; }
+  .midnight.v1-terminal .country-tab-body :is(h3, h4, p) { margin-block: 0 8px; }
+  .midnight.v1-terminal .country-tab-body .world-counts {
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+    margin: 0 0 10px;
+    gap: 7px;
+  }
+
+  .midnight.v1-terminal .country-tab-body .world-counts article {
+    min-width: 0;
+    padding: 9px 10px;
+    gap: 3px;
+    overflow-wrap: anywhere;
+  }
+
+  .midnight.v1-terminal .country-tab-body .world-counts strong { margin: 2px 0 0; font-size: 15px; line-height: 1.2; }
+  .midnight.v1-terminal .country-tab-body .world-counts :is(span, small) { margin: 0; font-size: 11px; line-height: 1.3; }
+  .midnight.v1-terminal .country-tab-body .country-chart-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-auto-rows: minmax(0, 1fr);
+    flex: 1;
+    min-height: 0;
+    gap: 9px;
+    margin: 0;
+  }
+
+  .midnight.v1-terminal .country-chart-grid > article {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    padding: 10px 10px 3px;
+  }
+
+  .midnight.v1-terminal .country-chart-grid .history-chart {
+    height: auto;
+    flex: 1;
+    min-height: 0;
+  }
+
+  .midnight.v1-terminal [aria-label="Regional Indicator Details"] > .country-chart-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .midnight.v1-terminal :is(.country-society, .property-markets, .country-sovereign, .energy-composition) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    align-items: start;
+  }
+
+  .midnight.v1-terminal :is(.country-society, .property-markets, .country-sovereign) .world-counts {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .midnight.v1-terminal :is(.country-households, .country-politics, .property-markets > article, .country-sovereign > section) {
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+  }
+
+  .midnight.v1-terminal .country-politics .country-composition {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    gap: 10px;
+    margin: 0;
+  }
+
+  .midnight.v1-terminal .country-politics .composition-chart { height: 145px; }
+  .midnight.v1-terminal .country-politics .table-scroll { max-height: 230px; }
+  .midnight.v1-terminal .country-households .world-counts small { display: none; }
+  .midnight.v1-terminal .country-tab-body .country-property > .country-chart-grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+  .midnight.v1-terminal .country-property > .world-counts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .midnight.v1-terminal .energy-composition { flex: 1; min-height: 0; align-items: stretch; }
+  .midnight.v1-terminal .energy-composition .composition-chart { height: clamp(240px, 37dvh, 420px); }
+  .midnight.v1-terminal .energy-composition > .table-scroll { align-self: start; max-height: 100%; }
+
+  .midnight.v1-terminal .portfolio-detail > .portfolio-inspector {
+    flex: 1;
+    min-height: 0;
+    grid-template-columns: minmax(0, 1fr) minmax(340px, 30%);
+    grid-template-rows: minmax(0, 1fr);
+    align-items: stretch;
+  }
+
+  .midnight.v1-terminal .portfolio-inspector > div:not([hidden]),
+  .midnight.v1-terminal .portfolio-inspector .asset-sheet { display: contents; }
+  .midnight.v1-terminal .portfolio-inspector .instrument-rail:has(.order-submit),
+  .midnight.v1-terminal .investor-panel > .market-terminal.analysis-expanded .instrument-rail:has(.order-submit) {
+    align-self: stretch;
+    min-height: 0;
+    max-height: none;
+    overflow: visible;
+  }
+
+  .midnight.v1-terminal :is(.portfolio-inspector, .secondary-terminal) .instrument-main,
+  .midnight.v1-terminal :is(.portfolio-inspector, .secondary-terminal) .instrument-chart-region {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 0;
+  }
+
+  .midnight.v1-terminal :is(.portfolio-inspector, .secondary-terminal) .instrument-chart-region .history-chart,
+  .midnight.v1-terminal .economy-chart > :is(.history-chart, .economy-chart-empty) {
+    height: auto;
+    flex: 1;
+    min-height: 185px;
+  }
+
+  .midnight.v1-terminal .instrument-detail-body > .financial-metrics {
+    grid-template-columns: repeat(auto-fit, minmax(132px, 1fr));
+    gap: 7px;
+    margin: 0;
+    padding-top: 8px;
+  }
+
+  .midnight.v1-terminal .instrument-detail-body .financial-metrics article { padding: 9px 10px; }
+  .midnight.v1-terminal .resource-reserves .table-scroll { max-height: 150px; }
+  .midnight.v1-terminal .portfolio-tab-body[data-portfolio-tab="cash"] > :not(.table-scroll) { flex: none; }
+  .midnight.v1-terminal .portfolio-tab-body[data-portfolio-tab="cash"] > .table-scroll { margin-bottom: 10px; }
+  .midnight.v1-terminal .portfolio-tab-body .financing-ticket { margin: 8px 0 0; padding: 12px; }
+  .midnight.v1-terminal .portfolio-tab-body .financing-ticket .settings { gap: 7px; }
+  .midnight.v1-terminal .portfolio-tab-body .financing-ticket .settings > :is(label, button) { grid-column: auto; }
+  .midnight.v1-terminal .portfolio-tab-body .financing-ticket .settings { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .midnight.v1-terminal .portfolio-exposure {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: auto minmax(0, 1fr);
+    flex: 1;
+    min-height: 0;
+    gap: 10px;
+  }
+
+  .midnight.v1-terminal .portfolio-exposure > .panel-title { grid-column: 1 / -1; }
+  .midnight.v1-terminal .portfolio-exposure .history-chart { height: 100%; min-height: 0; }
+  .midnight.v1-terminal .portfolio-exposure > .table-scroll { min-height: 0; overflow: auto; }
+  .midnight.v1-terminal .portfolio-news-list { max-height: min(30dvh, 280px); overflow: auto; }
+  .midnight.v1-terminal .portfolio-overview .wealth-history .history-chart { height: 170px; }
+
+  .midnight.v1-terminal .secondary-detail .secondary-terminal {
+    display: flex !important;
+    align-items: stretch;
+  }
+
+  .midnight.v1-terminal .secondary-detail .instrument-heading { padding-bottom: 10px; }
+  .midnight.v1-terminal .secondary-terminal:not(.analysis-expanded) .instrument-rail,
+  .midnight.v1-terminal .forex-directory .secondary-detail .asset-preview {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 0;
+    max-height: none;
+    overflow: visible;
+  }
+
+  .midnight.v1-terminal .forex-directory .secondary-detail .asset-preview { margin-bottom: 0; }
+  .midnight.v1-terminal .forex-directory .asset-preview .preview-chart { flex: 1; height: auto; min-height: 125px; }
+  .midnight.v1-terminal .bond-workspace .secondary-terminal .asset-sheet .instrument-main { display: flex; }
+  .midnight.v1-terminal .supply-detail-layout { flex: 1; min-height: 0; align-items: stretch; }
+  .midnight.v1-terminal .supply-history-grid { flex: 1; min-height: 0; }
+  .midnight.v1-terminal .supply-history-grid > article { display: flex; flex-direction: column; min-height: 0; }
+  .midnight.v1-terminal .supply-history-grid .history-chart,
+  .midnight.v1-terminal .supply-countries .country-shares { flex: 1; height: auto; min-height: 130px; }
+  .midnight.v1-terminal .all-production-countries > .table-scroll { height: min(18dvh, 180px); overflow: auto; }
+  .midnight.v1-terminal .news-workspace .news-content { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); }
+  .midnight.v1-terminal .news-article-body { max-width: none; }
+}

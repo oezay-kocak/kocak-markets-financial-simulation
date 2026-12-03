@@ -10,6 +10,12 @@ A Python desktop simulation connecting macroeconomics, company fundamentals, pro
 
 ![Markets: live quotes, company drivers, price history and trading controls](docs/assets/markets.png)
 
+## Project versions
+
+[Kocak Markets 2](v2/README.md) is the Windows desktop edition built with Rust, Tauri and React. [Windows build instructions](v2/BUILD-WINDOWS.md) and [RC2 changes](v2/RELEASE-NOTES.md) accompany the V2 source.
+
+The historical Python edition remains available below. Its MIT license applies to V1. V2 application code is proprietary and available for inspection. Individual third-party components retain their own terms.
+
 ## What is Kocak Markets?
 
 Kocak Markets combines a financial terminal with an evolving economic world. Follow a country's inflation and interest rates, inspect a company's fundamentals and supply chain, compare financial instruments, and see how your positions develop over time. The application generates its own countries, companies, prices and events; it uses no live market feed.
@@ -168,4 +174,4 @@ Feature freeze defines the delivered portfolio scope; it does not rule out futur
 
 **Author:** Özay Kocak · Banking, business analysis and self-directed product/software learning. Built through domain knowledge, AI-assisted implementation, measurement and iterative validation.
 
-Read the [case study](docs/project_background.md), [architecture](docs/architecture.md) and [model assumptions](docs/model_assumptions.md). Released under the [MIT License](LICENSE).
+Read the [case study](docs/project_background.md), [architecture](docs/architecture.md) and [model assumptions](docs/model_assumptions.md). The V1 edition is released under the [MIT License](LICENSE).

@@ -1,0 +1,28 @@
+productName = "Kocak Markets"
+version = "0.1.0"
+identifier = "com.kocak.markets"
+
+[build]
+frontendDist = "../dist"
+devUrl = "http://localhost:1420"
+beforeDevCommand = "pnpm dev"
+beforeBuildCommand = "pnpm build"
+
+[app]
+[[app.windows]]
+title = "Kocak Markets"
+width = 1360
+height = 860
+minWidth = 800
+minHeight = 600
+
+[app.security]
+csp = "default-src 'self'; connect-src ipc: http://ipc.localhost; style-src 'self' 'unsafe-inline'; img-src 'self' asset: http://asset.localhost data:"
+
+[bundle]
+active = false
+icon = ["icons/icon.ico"]
+
+[bundle.resources]
+"../.cache/duckdb/1.4.4/duckdb.dll" = "duckdb.dll"
+"../licenses/DuckDB.txt" = "licenses/DuckDB.txt"

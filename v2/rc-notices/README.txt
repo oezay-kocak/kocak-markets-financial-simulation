@@ -1,0 +1,5 @@
+Kocak Markets 2 | Windows x64 demonstration build
+The V2 application is proprietary. V1-MIT.txt accompanies reused material from Kocak Markets V1, including the Windows icon, and applies to those V1 components. The third-party terms in this folder cover their respective components.
+The editable country dataset used by the application is supplied as w01-countries.json under ODbL 1.0. W01_DATA_SOURCES.md identifies the geographic and economic sources and modifications. World Bank indicators: https://creativecommons.org/licenses/by/4.0/
+The Inter font uses the SIL Open Font License. DuckDB 1.4.4 and its component notices accompany the bundled database library. WebView2-LICENSE.txt and WebView2-NOTICE.txt accompany the Microsoft SDK loader. The Evergreen WebView2 Runtime is supplied separately by Microsoft.
+Rust-dependency-notices.txt includes package versions, original license terms and source locations for the Windows build dependency set. The unchanged MPL-covered package sources are available at the versioned crate links listed there. Frontend-notices.txt covers the bundled JavaScript packages.

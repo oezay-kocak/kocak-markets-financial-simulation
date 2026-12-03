@@ -1,0 +1,3129 @@
+{
+  "profiles": {
+    "american": {
+      "cores": [
+        "well",
+        "ford",
+        "crest",
+        "field",
+        "brook",
+        "mere",
+        "stone",
+        "wood",
+        "vale",
+        "ridge"
+      ],
+      "legal": [
+        "Inc.",
+        "Corp."
+      ],
+      "bank": "Bank"
+    },
+    "british": {
+      "cores": [
+        "worth",
+        "ley",
+        "hurst",
+        "ford",
+        "combe",
+        "bridge",
+        "shaw",
+        "wick",
+        "well",
+        "field"
+      ],
+      "legal": [
+        "plc",
+        "Holdings"
+      ],
+      "bank": "Bank"
+    },
+    "caribbean": {
+      "cores": [
+        "bay",
+        "shore",
+        "grove",
+        "harbour",
+        "crest",
+        "point",
+        "palm",
+        "vale",
+        "reef",
+        "mere"
+      ],
+      "legal": [
+        "Ltd.",
+        "Holdings"
+      ],
+      "bank": "Bank"
+    },
+    "german": {
+      "cores": [
+        "feld",
+        "heim",
+        "berg",
+        "mark",
+        "bach",
+        "tal",
+        "stern",
+        "werk",
+        "hain",
+        "wacht"
+      ],
+      "legal": [
+        "AG",
+        "SE"
+      ],
+      "bank": "Bank"
+    },
+    "french": {
+      "cores": [
+        "mont",
+        "val",
+        "ciel",
+        "roche",
+        "terre",
+        "mer",
+        "belle",
+        "cour",
+        "rive",
+        "clair"
+      ],
+      "legal": [
+        "SA",
+        "Groupe"
+      ],
+      "bank": "Banque"
+    },
+    "spanish": {
+      "cores": [
+        "sol",
+        "mar",
+        "terra",
+        "nova",
+        "delva",
+        "luz",
+        "alto",
+        "ria",
+        "monte",
+        "vela"
+      ],
+      "legal": [
+        "SA",
+        "Grupo"
+      ],
+      "bank": "Banco"
+    },
+    "portuguese": {
+      "cores": [
+        "luz",
+        "mar",
+        "verde",
+        "vale",
+        "nova",
+        "serra",
+        "sol",
+        "tejo",
+        "terra",
+        "vento"
+      ],
+      "legal": [
+        "SA",
+        "Grupo"
+      ],
+      "bank": "Banco"
+    },
+    "italian": {
+      "cores": [
+        "monti",
+        "valli",
+        "sera",
+        "nova",
+        "vento",
+        "luce",
+        "alto",
+        "riva",
+        "oro",
+        "bella"
+      ],
+      "legal": [
+        "SpA",
+        "Gruppo"
+      ],
+      "bank": "Banca"
+    },
+    "nordic": {
+      "cores": [
+        "vik",
+        "holm",
+        "dal",
+        "lund",
+        "berg",
+        "gaard",
+        "strand",
+        "heim",
+        "mark",
+        "sund"
+      ],
+      "legal": [
+        "AB",
+        "ASA"
+      ],
+      "bank": "Bank"
+    },
+    "icelandic": {
+      "cores": [
+        "vik",
+        "fell",
+        "dal",
+        "nes",
+        "hof",
+        "berg",
+        "heim",
+        "borg",
+        "land",
+        "eyri"
+      ],
+      "legal": [
+        "hf.",
+        "Holdings"
+      ],
+      "bank": "Banki"
+    },
+    "finnic": {
+      "cores": [
+        "la",
+        "niemi",
+        "koski",
+        "virta",
+        "salo",
+        "maki",
+        "meri",
+        "saari",
+        "harju",
+        "ranta"
+      ],
+      "legal": [
+        "Oyj",
+        "Group"
+      ],
+      "bank": "Pankki"
+    },
+    "dutch": {
+      "cores": [
+        "dam",
+        "veen",
+        "veld",
+        "meer",
+        "beek",
+        "brug",
+        "haven",
+        "burg",
+        "stra",
+        "broek"
+      ],
+      "legal": [
+        "NV",
+        "Groep"
+      ],
+      "bank": "Bank"
+    },
+    "polish": {
+      "cores": [
+        "pol",
+        "mir",
+        "nowa",
+        "szyn",
+        "bor",
+        "las",
+        "dar",
+        "met",
+        "wica",
+        "skor"
+      ],
+      "legal": [
+        "SA",
+        "Grupa"
+      ],
+      "bank": "Bank"
+    },
+    "czech": {
+      "cores": [
+        "stav",
+        "mir",
+        "hrad",
+        "nov",
+        "les",
+        "bor",
+        "most",
+        "dar",
+        "tech",
+        "rad"
+      ],
+      "legal": [
+        "AS",
+        "Skupina"
+      ],
+      "bank": "Banka"
+    },
+    "slavic": {
+      "cores": [
+        "grad",
+        "mir",
+        "nov",
+        "pol",
+        "slav",
+        "bor",
+        "dar",
+        "zora",
+        "plan",
+        "most"
+      ],
+      "legal": [
+        "AD",
+        "Grupa"
+      ],
+      "bank": "Banka"
+    },
+    "russian": {
+      "cores": [
+        "grad",
+        "mir",
+        "neft",
+        "stal",
+        "prom",
+        "les",
+        "dar",
+        "zor",
+        "trans",
+        "pol"
+      ],
+      "legal": [
+        "PAO",
+        "Group"
+      ],
+      "bank": "Bank"
+    },
+    "ukrainian": {
+      "cores": [
+        "grad",
+        "svit",
+        "lan",
+        "mir",
+        "zor",
+        "dar",
+        "pol",
+        "lis",
+        "tek",
+        "most"
+      ],
+      "legal": [
+        "PAT",
+        "Group"
+      ],
+      "bank": "Bank"
+    },
+    "hungarian": {
+      "cores": [
+        "feny",
+        "liget",
+        "var",
+        "halom",
+        "kert",
+        "mez",
+        "part",
+        "koz",
+        "hegy",
+        "arany"
+      ],
+      "legal": [
+        "Nyrt.",
+        "Csoport"
+      ],
+      "bank": "Bank"
+    },
+    "romanian": {
+      "cores": [
+        "mar",
+        "vale",
+        "dor",
+        "mir",
+        "codr",
+        "munte",
+        "lum",
+        "stela",
+        "nou",
+        "vant"
+      ],
+      "legal": [
+        "SA",
+        "Grup"
+      ],
+      "bank": "Banca"
+    },
+    "baltic": {
+      "cores": [
+        "balt",
+        "vara",
+        "lina",
+        "meza",
+        "saule",
+        "vilna",
+        "krasta",
+        "dara",
+        "sila",
+        "rasa"
+      ],
+      "legal": [
+        "AB",
+        "Group"
+      ],
+      "bank": "Bank"
+    },
+    "greek": {
+      "cores": [
+        "polis",
+        "neos",
+        "theon",
+        "doros",
+        "kratos",
+        "phos",
+        "navis",
+        "thal",
+        "aster",
+        "ion"
+      ],
+      "legal": [
+        "SA",
+        "Omilos"
+      ],
+      "bank": "Trapeza"
+    },
+    "albanian": {
+      "cores": [
+        "besa",
+        "drita",
+        "mal",
+        "det",
+        "vera",
+        "arta",
+        "ilir",
+        "bor",
+        "shqip",
+        "lira"
+      ],
+      "legal": [
+        "ShA",
+        "Group"
+      ],
+      "bank": "Banka"
+    },
+    "irish": {
+      "cores": [
+        "glen",
+        "more",
+        "dara",
+        "conn",
+        "clon",
+        "agh",
+        "ross",
+        "vale",
+        "shan",
+        "derry"
+      ],
+      "legal": [
+        "plc",
+        "Group"
+      ],
+      "bank": "Bank"
+    },
+    "maltese": {
+      "cores": [
+        "mar",
+        "bahta",
+        "zejtun",
+        "gholja",
+        "rotta",
+        "port",
+        "warda",
+        "nova",
+        "rama",
+        "gebla"
+      ],
+      "legal": [
+        "plc",
+        "Group"
+      ],
+      "bank": "Bank"
+    },
+    "turkish": {
+      "cores": [
+        "san",
+        "tek",
+        "kaya",
+        "han",
+        "yel",
+        "demir",
+        "ay",
+        "deniz",
+        "dogan",
+        "yurt"
+      ],
+      "legal": [
+        "AS",
+        "Holding"
+      ],
+      "bank": "Bankasi"
+    },
+    "turkic": {
+      "cores": [
+        "tas",
+        "altyn",
+        "han",
+        "yol",
+        "ar",
+        "bolat",
+        "el",
+        "tek",
+        "tau",
+        "orda"
+      ],
+      "legal": [
+        "JSC",
+        "Group"
+      ],
+      "bank": "Bank"
+    },
+    "arabic": {
+      "cores": [
+        "nour",
+        "amar",
+        "safa",
+        "bahar",
+        "salam",
+        "rawan",
+        "manar",
+        "rayan",
+        "hadid",
+        "sahar"
+      ],
+      "legal": [
+        "PJSC",
+        "Holding"
+      ],
+      "bank": "Bank"
+    },
+    "persian": {
+      "cores": [
+        "mehr",
+        "pars",
+        "azar",
+        "nik",
+        "rosh",
+        "ava",
+        "shahr",
+        "sina",
+        "saman",
+        "far"
+      ],
+      "legal": [
+        "PJSC",
+        "Group"
+      ],
+      "bank": "Bank"
+    },
+    "armenian": {
+      "cores": [
+        "yan",
+        "avan",
+        "shen",
+        "ar",
+        "uni",
+        "kar",
+        "areg",
+        "hay",
+        "mas",
+        "vard"
+      ],
+      "legal": [
+        "OJSC",
+        "Group"
+      ],
+      "bank": "Bank"
+    },
+    "georgian": {
+      "cores": [
+        "eli",
+        "uri",
+        "kari",
+        "ioni",
+        "vela",
+        "teni",
+        "beri",
+        "mar",
+        "mani",
+        "ori"
+      ],
+      "legal": [
+        "JSC",
+        "Group"
+      ],
+      "bank": "Bank"
+    },
+    "indian": {
+      "cores": [
+        "naya",
+        "veda",
+        "shakti",
+        "dara",
+        "mitra",
+        "vara",
+        "tara",
+        "jyoti",
+        "mantra",
+        "sagar"
+      ],
+      "legal": [
+        "Ltd.",
+        "Industries"
+      ],
+      "bank": "Bank"
+    },
+    "bengali": {
+      "cores": [
+        "tara",
+        "ali",
+        "bon",
+        "nagar",
+        "shakti",
+        "dhara",
+        "asha",
+        "rupa",
+        "rekha",
+        "uday"
+      ],
+      "legal": [
+        "PLC",
+        "Group"
+      ],
+      "bank": "Bank"
+    },
+    "urdu": {
+      "cores": [
+        "abad",
+        "noor",
+        "mehar",
+        "safa",
+        "aman",
+        "roshan",
+        "zar",
+        "nisar",
+        "shan",
+        "nawa"
+      ],
+      "legal": [
+        "Ltd.",
+        "Group"
+      ],
+      "bank": "Bank"
+    },
+    "nepali": {
+      "cores": [
+        "tara",
+        "jyoti",
+        "dhara",
+        "shakti",
+        "nava",
+        "shree",
+        "deep",
+        "jagat",
+        "kiran",
+        "setu"
+      ],
+      "legal": [
+        "Ltd.",
+        "Group"
+      ],
+      "bank": "Bank"
+    },
+    "sinhala": {
+      "cores": [
+        "lanka",
+        "rasa",
+        "hera",
+        "jaya",
+        "sara",
+        "mal",
+        "nila",
+        "seya",
+        "randu",
+        "vidu"
+      ],
+      "legal": [
+        "PLC",
+        "Holdings"
+      ],
+      "bank": "Bank"
+    },
+    "divehi": {
+      "cores": [
+        "veli",
+        "fushi",
+        "faro",
+        "kuru",
+        "nooru",
+        "maha",
+        "ranu",
+        "vaali",
+        "finu",
+        "huraa"
+      ],
+      "legal": [
+        "PLC",
+        "Group"
+      ],
+      "bank": "Bank"
+    },
+    "chinese": {
+      "cores": [
+        "yuan",
+        "sheng",
+        "xin",
+        "tai",
+        "he",
+        "rong",
+        "ming",
+        "da",
+        "wei",
+        "hua"
+      ],
+      "legal": [
+        "Holdings",
+        "Group"
+      ],
+      "bank": "Bank"
+    },
+    "japanese": {
+      "cores": [
+        "mori",
+        "kawa",
+        "saki",
+        "nami",
+        "hara",
+        "tani",
+        "shima",
+        "oka",
+        "miya",
+        "sawa"
+      ],
+      "legal": [
+        "Holdings",
+        "KK"
+      ],
+      "bank": "Ginko"
+    },
+    "korean": {
+      "cores": [
+        "seong",
+        "won",
+        "han",
+        "jin",
+        "dae",
+        "woo",
+        "rin",
+        "yeon",
+        "seon",
+        "nam"
+      ],
+      "legal": [
+        "Holdings",
+        "Group"
+      ],
+      "bank": "Bank"
+    },
+    "malay": {
+      "cores": [
+        "jaya",
+        "maju",
+        "mas",
+        "raya",
+        "indah",
+        "putra",
+        "prima",
+        "bina",
+        "wana",
+        "utama"
+      ],
+      "legal": [
+        "Berhad",
+        "Holdings"
+      ],
+      "bank": "Bank"
+    },
+    "thai": {
+      "cores": [
+        "chai",
+        "thana",
+        "siri",
+        "phan",
+        "rat",
+        "som",
+        "phat",
+        "wana",
+        "thong",
+        "dee"
+      ],
+      "legal": [
+        "PCL",
+        "Group"
+      ],
+      "bank": "Bank"
+    },
+    "vietnamese": {
+      "cores": [
+        "phat",
+        "thinh",
+        "loc",
+        "son",
+        "hai",
+        "phuc",
+        "khang",
+        "binh",
+        "nam",
+        "hoa"
+      ],
+      "legal": [
+        "JSC",
+        "Group"
+      ],
+      "bank": "Bank"
+    },
+    "filipino": {
+      "cores": [
+        "laya",
+        "diwa",
+        "silang",
+        "hiraya",
+        "bayan",
+        "liwanag",
+        "giliw",
+        "lakbay",
+        "sinag",
+        "likha"
+      ],
+      "legal": [
+        "Inc.",
+        "Holdings"
+      ],
+      "bank": "Bank"
+    },
+    "khmer": {
+      "cores": [
+        "sok",
+        "chan",
+        "chea",
+        "reach",
+        "phum",
+        "kiri",
+        "mean",
+        "ang",
+        "rach",
+        "visal"
+      ],
+      "legal": [
+        "PLC",
+        "Group"
+      ],
+      "bank": "Bank"
+    },
+    "lao": {
+      "cores": [
+        "xay",
+        "kham",
+        "thong",
+        "phou",
+        "souk",
+        "phon",
+        "si",
+        "vong",
+        "dao",
+        "thip"
+      ],
+      "legal": [
+        "PLC",
+        "Group"
+      ],
+      "bank": "Bank"
+    },
+    "burmese": {
+      "cores": [
+        "thiri",
+        "myat",
+        "than",
+        "lin",
+        "kyaw",
+        "aye",
+        "maw",
+        "win",
+        "htet",
+        "yadan"
+      ],
+      "legal": [
+        "Ltd.",
+        "Group"
+      ],
+      "bank": "Bank"
+    },
+    "mongolian": {
+      "cores": [
+        "erdene",
+        "tulga",
+        "naran",
+        "khishig",
+        "saruul",
+        "tenger",
+        "altan",
+        "nomad",
+        "soyol",
+        "delger"
+      ],
+      "legal": [
+        "JSC",
+        "Group"
+      ],
+      "bank": "Bank"
+    },
+    "hebrew": {
+      "cores": [
+        "or",
+        "ram",
+        "tal",
+        "gal",
+        "shai",
+        "ar",
+        "nav",
+        "raz",
+        "kesher",
+        "adir"
+      ],
+      "legal": [
+        "Ltd.",
+        "Group"
+      ],
+      "bank": "Bank"
+    },
+    "swahili": {
+      "cores": [
+        "jua",
+        "bora",
+        "imani",
+        "anga",
+        "nuru",
+        "umoja",
+        "asili",
+        "pwani",
+        "mwanga",
+        "zuri"
+      ],
+      "legal": [
+        "PLC",
+        "Group"
+      ],
+      "bank": "Bank"
+    },
+    "east_african": {
+      "cores": [
+        "nuru",
+        "imara",
+        "moyo",
+        "kazi",
+        "amani",
+        "simba",
+        "mbali",
+        "umoja",
+        "safi",
+        "baraka"
+      ],
+      "legal": [
+        "PLC",
+        "Group"
+      ],
+      "bank": "Bank"
+    },
+    "west_african": {
+      "cores": [
+        "ade",
+        "akwa",
+        "ola",
+        "kora",
+        "anya",
+        "sona",
+        "diara",
+        "kuma",
+        "boro",
+        "ndara"
+      ],
+      "legal": [
+        "PLC",
+        "Group"
+      ],
+      "bank": "Bank"
+    },
+    "southern_african": {
+      "cores": [
+        "moya",
+        "khaya",
+        "batho",
+        "hlaba",
+        "lefa",
+        "ndaba",
+        "thaba",
+        "sala",
+        "kgala",
+        "sona"
+      ],
+      "legal": [
+        "Ltd.",
+        "Holdings"
+      ],
+      "bank": "Bank"
+    },
+    "francophone": {
+      "cores": [
+        "kora",
+        "bana",
+        "sama",
+        "diara",
+        "sira",
+        "kalo",
+        "bondo",
+        "yara",
+        "mond",
+        "terre"
+      ],
+      "legal": [
+        "SA",
+        "Groupe"
+      ],
+      "bank": "Banque"
+    },
+    "ethiopian": {
+      "cores": [
+        "abeba",
+        "tana",
+        "selam",
+        "berhan",
+        "tena",
+        "ayana",
+        "alem",
+        "meskel",
+        "gada",
+        "abiy"
+      ],
+      "legal": [
+        "SC",
+        "Group"
+      ],
+      "bank": "Bank"
+    },
+    "somali": {
+      "cores": [
+        "nabad",
+        "iftiin",
+        "barwaaqo",
+        "dal",
+        "waaberi",
+        "hir",
+        "roob",
+        "bari",
+        "ilays",
+        "hodan"
+      ],
+      "legal": [
+        "Ltd.",
+        "Group"
+      ],
+      "bank": "Bank"
+    },
+    "malagasy": {
+      "cores": [
+        "soa",
+        "tsara",
+        "avo",
+        "mena",
+        "vola",
+        "tana",
+        "aina",
+        "maitso",
+        "hazo",
+        "rano"
+      ],
+      "legal": [
+        "SA",
+        "Group"
+      ],
+      "bank": "Banky"
+    },
+    "pacific": {
+      "cores": [
+        "nui",
+        "lani",
+        "moana",
+        "rova",
+        "vanua",
+        "arua",
+        "vale",
+        "tanoa",
+        "malu",
+        "rafi"
+      ],
+      "legal": [
+        "Ltd.",
+        "Holdings"
+      ],
+      "bank": "Bank"
+    }
+  },
+  "countries": {
+    "AFG": {
+      "english": "Afghanistan",
+      "profile": "persian",
+      "roots": [
+        "Pamir",
+        "Hindar",
+        "Arghand",
+        "Kohsar",
+        "Safed",
+        "Roshan"
+      ]
+    },
+    "AGO": {
+      "english": "Angola",
+      "profile": "portuguese",
+      "roots": [
+        "Kwanza",
+        "Luara",
+        "Bengua",
+        "Huambo",
+        "Quissama",
+        "Calemba"
+      ]
+    },
+    "ALB": {
+      "english": "Albania",
+      "profile": "albanian",
+      "roots": [
+        "Arber",
+        "Ilira",
+        "Drina",
+        "Valbona",
+        "Shkodra",
+        "Besa"
+      ]
+    },
+    "ARE": {
+      "english": "United Arab Emirates",
+      "profile": "arabic",
+      "roots": [
+        "Nakhil",
+        "Marjan",
+        "Sahil",
+        "Waha",
+        "Barq",
+        "Emara"
+      ]
+    },
+    "ARG": {
+      "english": "Argentina",
+      "profile": "spanish",
+      "roots": [
+        "Pampera",
+        "Austral",
+        "Calden",
+        "Patagor",
+        "Rioplat",
+        "Alamora"
+      ]
+    },
+    "ARM": {
+      "english": "Armenia",
+      "profile": "armenian",
+      "roots": [
+        "Ararat",
+        "Arevik",
+        "Nairi",
+        "Sevan",
+        "Vanadzor",
+        "Tavush"
+      ]
+    },
+    "AUS": {
+      "english": "Australia",
+      "profile": "british",
+      "roots": [
+        "Wattle",
+        "Jarrah",
+        "Waratah",
+        "Redgum",
+        "Karrin",
+        "Bellar"
+      ]
+    },
+    "AUT": {
+      "english": "Austria",
+      "profile": "german",
+      "roots": [
+        "Donau",
+        "Alpen",
+        "Enns",
+        "Traun",
+        "Wachau",
+        "Styria"
+      ]
+    },
+    "AZE": {
+      "english": "Azerbaijan",
+      "profile": "turkic",
+      "roots": [
+        "Khazar",
+        "Araz",
+        "Shirvan",
+        "Absher",
+        "Karavan",
+        "Goy"
+      ]
+    },
+    "BDI": {
+      "english": "Burundi",
+      "profile": "east_african",
+      "roots": [
+        "Ruvubu",
+        "Rusizi",
+        "Kibira",
+        "Mutara",
+        "Gitega",
+        "Karera"
+      ]
+    },
+    "BEL": {
+      "english": "Belgium",
+      "profile": "french",
+      "roots": [
+        "Brabant",
+        "Meuse",
+        "Ardenne",
+        "Dyle",
+        "Escaut",
+        "Brugelin"
+      ]
+    },
+    "BEN": {
+      "english": "Benin",
+      "profile": "francophone",
+      "roots": [
+        "Atakora",
+        "Oueme",
+        "Alibori",
+        "Savalou",
+        "Dassa",
+        "Zou"
+      ]
+    },
+    "BFA": {
+      "english": "Burkina Faso",
+      "profile": "francophone",
+      "roots": [
+        "Yennenga",
+        "Mouhoun",
+        "Nakamba",
+        "Sourou",
+        "Tenkodo",
+        "Komoe"
+      ]
+    },
+    "BGD": {
+      "english": "Bangladesh",
+      "profile": "bengali",
+      "roots": [
+        "Padma",
+        "Meghna",
+        "Rupali",
+        "Sonali",
+        "Jamuna",
+        "Barendra"
+      ]
+    },
+    "BGR": {
+      "english": "Bulgaria",
+      "profile": "slavic",
+      "roots": [
+        "Balkan",
+        "Rodopa",
+        "Trakia",
+        "Iskar",
+        "Pirin",
+        "Yantra"
+      ]
+    },
+    "BHR": {
+      "english": "Bahrain",
+      "profile": "arabic",
+      "roots": [
+        "Dilmun",
+        "Manara",
+        "Awal",
+        "Danat",
+        "Zallaq",
+        "Rimal"
+      ]
+    },
+    "BHS": {
+      "english": "Bahamas",
+      "profile": "caribbean",
+      "roots": [
+        "Lucaya",
+        "Abaco",
+        "Eleuther",
+        "Andros",
+        "Exuma",
+        "Bimini"
+      ]
+    },
+    "BIH": {
+      "english": "Bosnia and Herzegovina",
+      "profile": "slavic",
+      "roots": [
+        "Bosna",
+        "Neretva",
+        "Una",
+        "Drina",
+        "Vrbas",
+        "Herceg"
+      ]
+    },
+    "BLR": {
+      "english": "Belarus",
+      "profile": "slavic",
+      "roots": [
+        "Berezina",
+        "Neman",
+        "Poles",
+        "Pripyat",
+        "Sozh",
+        "Dvina"
+      ]
+    },
+    "BOL": {
+      "english": "Bolivia",
+      "profile": "spanish",
+      "roots": [
+        "Illima",
+        "Andera",
+        "Altiplana",
+        "Chacora",
+        "Salaro",
+        "Achuma"
+      ]
+    },
+    "BRA": {
+      "english": "Brazil",
+      "profile": "portuguese",
+      "roots": [
+        "Auriverde",
+        "Ipora",
+        "Cerrado",
+        "Parana",
+        "Jacara",
+        "Serena"
+      ]
+    },
+    "BRB": {
+      "english": "Barbados",
+      "profile": "caribbean",
+      "roots": [
+        "Bajan",
+        "Bridgemere",
+        "Coralbay",
+        "Carlisle",
+        "Bracken",
+        "Seabourne"
+      ]
+    },
+    "BRN": {
+      "english": "Brunei",
+      "profile": "malay",
+      "roots": [
+        "Daruna",
+        "Muara",
+        "Belait",
+        "Tembura",
+        "Seria",
+        "Laksana"
+      ]
+    },
+    "BWA": {
+      "english": "Botswana",
+      "profile": "southern_african",
+      "roots": [
+        "Kgaladi",
+        "Okavira",
+        "Tsodilo",
+        "Moremi",
+        "Limpopo",
+        "Mokala"
+      ]
+    },
+    "CAF": {
+      "english": "Central African Republic",
+      "profile": "francophone",
+      "roots": [
+        "Oubangui",
+        "Sangha",
+        "Lobaye",
+        "Mbari",
+        "Kotto",
+        "Bamingui"
+      ]
+    },
+    "CAN": {
+      "english": "Canada",
+      "profile": "british",
+      "roots": [
+        "Mapleridge",
+        "Laurent",
+        "Cedarvale",
+        "Boreal",
+        "Norquay",
+        "Canterra"
+      ]
+    },
+    "CHE": {
+      "english": "Switzerland",
+      "profile": "german",
+      "roots": [
+        "Helvet",
+        "Alpenrhein",
+        "Limmat",
+        "Engadin",
+        "Tessin",
+        "Valdor"
+      ]
+    },
+    "CHL": {
+      "english": "Chile",
+      "profile": "spanish",
+      "roots": [
+        "Arauca",
+        "Atacora",
+        "Pacifera",
+        "Austrena",
+        "Maipo",
+        "Valpara"
+      ]
+    },
+    "CHN": {
+      "english": "China",
+      "profile": "chinese",
+      "roots": [
+        "Hua",
+        "Jin",
+        "Yun",
+        "Sheng",
+        "Long",
+        "Tian"
+      ]
+    },
+    "CIV": {
+      "english": "Cote d'Ivoire",
+      "profile": "francophone",
+      "roots": [
+        "Lagune",
+        "Comoera",
+        "Nzara",
+        "Bandama",
+        "Eburna",
+        "Sassandra"
+      ]
+    },
+    "CMR": {
+      "english": "Cameroon",
+      "profile": "francophone",
+      "roots": [
+        "Wouri",
+        "Sanaga",
+        "Adamaoua",
+        "Ntem",
+        "Nyong",
+        "Bamenda"
+      ]
+    },
+    "COD": {
+      "english": "Democratic Republic of the Congo",
+      "profile": "francophone",
+      "roots": [
+        "Lualaba",
+        "Katanga",
+        "Lomami",
+        "Kasai",
+        "Ituri",
+        "Mayombe"
+      ]
+    },
+    "COG": {
+      "english": "Republic of the Congo",
+      "profile": "francophone",
+      "roots": [
+        "Kouilou",
+        "Alima",
+        "Likouala",
+        "Niari",
+        "Poolra",
+        "Lefini"
+      ]
+    },
+    "COL": {
+      "english": "Colombia",
+      "profile": "spanish",
+      "roots": [
+        "Andiara",
+        "Orinoca",
+        "Magdal",
+        "Quindara",
+        "Santela",
+        "Cafetera"
+      ]
+    },
+    "CRI": {
+      "english": "Costa Rica",
+      "profile": "spanish",
+      "roots": [
+        "Talamara",
+        "Guacima",
+        "Puravera",
+        "Alajuela",
+        "Nicoya",
+        "Montivera"
+      ]
+    },
+    "CUB": {
+      "english": "Cuba",
+      "profile": "spanish",
+      "roots": [
+        "Siboney",
+        "Maravena",
+        "Cayara",
+        "Escambra",
+        "Guarina",
+        "Palmera"
+      ]
+    },
+    "CYP": {
+      "english": "Cyprus",
+      "profile": "greek",
+      "roots": [
+        "Kypria",
+        "Trooda",
+        "Akama",
+        "Salamina",
+        "Keryna",
+        "Karavia"
+      ]
+    },
+    "CZE": {
+      "english": "Czechia",
+      "profile": "czech",
+      "roots": [
+        "Vltava",
+        "Morava",
+        "Bohem",
+        "Orlice",
+        "Labe",
+        "Sazava"
+      ]
+    },
+    "DEU": {
+      "english": "Germany",
+      "profile": "german",
+      "roots": [
+        "Rhein",
+        "Havel",
+        "Elbe",
+        "Isar",
+        "Hansa",
+        "Spreen"
+      ]
+    },
+    "DJI": {
+      "english": "Djibouti",
+      "profile": "somali",
+      "roots": [
+        "Tadjoura",
+        "Assal",
+        "Goubet",
+        "Obock",
+        "Arta",
+        "Dorale"
+      ]
+    },
+    "DNK": {
+      "english": "Denmark",
+      "profile": "nordic",
+      "roots": [
+        "Sund",
+        "Skager",
+        "Fjord",
+        "Lim",
+        "Frede",
+        "Havn"
+      ]
+    },
+    "DOM": {
+      "english": "Dominican Republic",
+      "profile": "spanish",
+      "roots": [
+        "Quisqueya",
+        "Cibao",
+        "Ozama",
+        "Higuey",
+        "Yaque",
+        "Caribena"
+      ]
+    },
+    "DZA": {
+      "english": "Algeria",
+      "profile": "arabic",
+      "roots": [
+        "Djazair",
+        "Aures",
+        "Numidia",
+        "Ziban",
+        "Tassili",
+        "Mzab"
+      ]
+    },
+    "ECU": {
+      "english": "Ecuador",
+      "profile": "spanish",
+      "roots": [
+        "Intira",
+        "Guayara",
+        "Cayamba",
+        "Cotora",
+        "Galara",
+        "Esmeralda"
+      ]
+    },
+    "EGY": {
+      "english": "Egypt",
+      "profile": "arabic",
+      "roots": [
+        "Nilar",
+        "Misra",
+        "Theba",
+        "Delta",
+        "Nubara",
+        "Kharga"
+      ]
+    },
+    "ERI": {
+      "english": "Eritrea",
+      "profile": "ethiopian",
+      "roots": [
+        "Asmara",
+        "Anseba",
+        "Gash",
+        "Semen",
+        "Massawa",
+        "Dahlak"
+      ]
+    },
+    "ESP": {
+      "english": "Spain",
+      "profile": "spanish",
+      "roots": [
+        "Iberal",
+        "Solmera",
+        "Valdora",
+        "Montelar",
+        "Cantora",
+        "Arandela"
+      ]
+    },
+    "EST": {
+      "english": "Estonia",
+      "profile": "finnic",
+      "roots": [
+        "Eesti",
+        "Saare",
+        "Tartu",
+        "Pohja",
+        "Laane",
+        "Harju"
+      ]
+    },
+    "ETH": {
+      "english": "Ethiopia",
+      "profile": "ethiopian",
+      "roots": [
+        "Abay",
+        "Simien",
+        "Tana",
+        "Awash",
+        "Shewa",
+        "Arsi"
+      ]
+    },
+    "FIN": {
+      "english": "Finland",
+      "profile": "finnic",
+      "roots": [
+        "Saima",
+        "Kaira",
+        "Aalto",
+        "Tammi",
+        "Kivi",
+        "Virta"
+      ]
+    },
+    "FJI": {
+      "english": "Fiji",
+      "profile": "pacific",
+      "roots": [
+        "Viti",
+        "Lauka",
+        "Rewa",
+        "Namosi",
+        "Tavea",
+        "Kadavu"
+      ]
+    },
+    "FRA": {
+      "english": "France",
+      "profile": "french",
+      "roots": [
+        "Aubremont",
+        "Valenne",
+        "Beauciel",
+        "Clairon",
+        "Montelac",
+        "Rivelle"
+      ]
+    },
+    "GAB": {
+      "english": "Gabon",
+      "profile": "francophone",
+      "roots": [
+        "Ogooue",
+        "Loango",
+        "Nyanga",
+        "Ivindo",
+        "Minkebe",
+        "Akanda"
+      ]
+    },
+    "GBR": {
+      "english": "United Kingdom",
+      "profile": "british",
+      "roots": [
+        "Ashcombe",
+        "Westmere",
+        "Fenwick",
+        "Hawthorne",
+        "Bracken",
+        "Elling"
+      ]
+    },
+    "GEO": {
+      "english": "Georgia",
+      "profile": "georgian",
+      "roots": [
+        "Kartli",
+        "Alazani",
+        "Iveri",
+        "Rioni",
+        "Kolkha",
+        "Svan"
+      ]
+    },
+    "GHA": {
+      "english": "Ghana",
+      "profile": "west_african",
+      "roots": [
+        "Adinkra",
+        "Akoma",
+        "Asona",
+        "Kwahu",
+        "Densu",
+        "Birim"
+      ]
+    },
+    "GIN": {
+      "english": "Guinea",
+      "profile": "francophone",
+      "roots": [
+        "Fouta",
+        "Kakande",
+        "Nimba",
+        "Koliba",
+        "Konkoure",
+        "Milo"
+      ]
+    },
+    "GMB": {
+      "english": "Gambia",
+      "profile": "west_african",
+      "roots": [
+        "Jeliba",
+        "Kombo",
+        "Kachikally",
+        "Kiang",
+        "Niumi",
+        "Kantora"
+      ]
+    },
+    "GNB": {
+      "english": "Guinea-Bissau",
+      "profile": "portuguese",
+      "roots": [
+        "Cacheu",
+        "Bijara",
+        "Geba",
+        "Quinara",
+        "Corubal",
+        "Bafata"
+      ]
+    },
+    "GNQ": {
+      "english": "Equatorial Guinea",
+      "profile": "spanish",
+      "roots": [
+        "Bata",
+        "Bioko",
+        "Muni",
+        "Wele",
+        "Annobon",
+        "Niefang"
+      ]
+    },
+    "GRC": {
+      "english": "Greece",
+      "profile": "greek",
+      "roots": [
+        "Asteria",
+        "Heliona",
+        "Thalara",
+        "Kastora",
+        "Eleora",
+        "Doreas"
+      ]
+    },
+    "GTM": {
+      "english": "Guatemala",
+      "profile": "spanish",
+      "roots": [
+        "Quetzara",
+        "Ixim",
+        "Tikal",
+        "Atitlan",
+        "Motagua",
+        "Verapaz"
+      ]
+    },
+    "GUY": {
+      "english": "Guyana",
+      "profile": "caribbean",
+      "roots": [
+        "Demerara",
+        "Essequara",
+        "Kaietura",
+        "Rupununi",
+        "Berbice",
+        "Canje"
+      ]
+    },
+    "HND": {
+      "english": "Honduras",
+      "profile": "spanish",
+      "roots": [
+        "Copana",
+        "Ulua",
+        "Sulera",
+        "Choluteca",
+        "Yojoa",
+        "Olancho"
+      ]
+    },
+    "HRV": {
+      "english": "Croatia",
+      "profile": "slavic",
+      "roots": [
+        "Jadran",
+        "Sava",
+        "Krka",
+        "Dalmara",
+        "Velebit",
+        "Korana"
+      ]
+    },
+    "HTI": {
+      "english": "Haiti",
+      "profile": "french",
+      "roots": [
+        "Ayiti",
+        "Artibonite",
+        "Jacmera",
+        "Latiboli",
+        "Grandanse",
+        "Gonave"
+      ]
+    },
+    "HUN": {
+      "english": "Hungary",
+      "profile": "hungarian",
+      "roots": [
+        "Duna",
+        "Tisza",
+        "Pannon",
+        "Bakony",
+        "Matra",
+        "Arany"
+      ]
+    },
+    "IDN": {
+      "english": "Indonesia",
+      "profile": "malay",
+      "roots": [
+        "Nusara",
+        "Pertiwi",
+        "Garuda",
+        "Sagara",
+        "Cakra",
+        "Pradana"
+      ]
+    },
+    "IND": {
+      "english": "India",
+      "profile": "indian",
+      "roots": [
+        "Suryan",
+        "Vedara",
+        "Navira",
+        "Aranya",
+        "Indrava",
+        "Samraya"
+      ]
+    },
+    "IRL": {
+      "english": "Ireland",
+      "profile": "irish",
+      "roots": [
+        "Tirna",
+        "Glenara",
+        "Corran",
+        "Clonmere",
+        "Aislin",
+        "Dunara"
+      ]
+    },
+    "IRN": {
+      "english": "Iran",
+      "profile": "persian",
+      "roots": [
+        "Alborz",
+        "Parsa",
+        "Zagros",
+        "Mehr",
+        "Aryan",
+        "Kavir"
+      ]
+    },
+    "IRQ": {
+      "english": "Iraq",
+      "profile": "arabic",
+      "roots": [
+        "Rafidain",
+        "Dijla",
+        "Furat",
+        "Nahrain",
+        "Wasit",
+        "Sumer"
+      ]
+    },
+    "ISL": {
+      "english": "Iceland",
+      "profile": "icelandic",
+      "roots": [
+        "Eldur",
+        "Fjalla",
+        "Hrafna",
+        "Askja",
+        "Reykja",
+        "Nordur"
+      ]
+    },
+    "ISR": {
+      "english": "Israel",
+      "profile": "hebrew",
+      "roots": [
+        "Oran",
+        "Negev",
+        "Galil",
+        "Keshet",
+        "Carmel",
+        "Arava"
+      ]
+    },
+    "ITA": {
+      "english": "Italy",
+      "profile": "italian",
+      "roots": [
+        "Bellara",
+        "Valdoro",
+        "Montesera",
+        "Altavia",
+        "Rivanti",
+        "Lumera"
+      ]
+    },
+    "JAM": {
+      "english": "Jamaica",
+      "profile": "caribbean",
+      "roots": [
+        "Liguanea",
+        "Bluehaven",
+        "Oracabessa",
+        "Cockpit",
+        "Seville",
+        "Maroon"
+      ]
+    },
+    "JOR": {
+      "english": "Jordan",
+      "profile": "arabic",
+      "roots": [
+        "Nabati",
+        "Petra",
+        "Ajloun",
+        "Azraq",
+        "Moab",
+        "Wadi"
+      ]
+    },
+    "JPN": {
+      "english": "Japan",
+      "profile": "japanese",
+      "roots": [
+        "Haru",
+        "Aki",
+        "Mizu",
+        "Sora",
+        "Taka",
+        "Hoshi"
+      ]
+    },
+    "KAZ": {
+      "english": "Kazakhstan",
+      "profile": "turkic",
+      "roots": [
+        "Saryar",
+        "Altyn",
+        "Aral",
+        "Turan",
+        "Zhetysu",
+        "Ulytau"
+      ]
+    },
+    "KEN": {
+      "english": "Kenya",
+      "profile": "swahili",
+      "roots": [
+        "Tana",
+        "Mawingu",
+        "Nyota",
+        "Riftara",
+        "Bahari",
+        "Karibu"
+      ]
+    },
+    "KGZ": {
+      "english": "Kyrgyzstan",
+      "profile": "turkic",
+      "roots": [
+        "Ala",
+        "Issyk",
+        "Asman",
+        "Tengri",
+        "Naryn",
+        "Talas"
+      ]
+    },
+    "KHM": {
+      "english": "Cambodia",
+      "profile": "khmer",
+      "roots": [
+        "Sokha",
+        "Angkor",
+        "Mekong",
+        "Chanra",
+        "Bayon",
+        "Kirivong"
+      ]
+    },
+    "KOR": {
+      "english": "South Korea",
+      "profile": "korean",
+      "roots": [
+        "Han",
+        "Daon",
+        "Hae",
+        "Seong",
+        "Jinwoo",
+        "Saeron"
+      ]
+    },
+    "KWT": {
+      "english": "Kuwait",
+      "profile": "arabic",
+      "roots": [
+        "Bayan",
+        "Failaka",
+        "Burqan",
+        "Dasma",
+        "Jahra",
+        "Salmiya"
+      ]
+    },
+    "LAO": {
+      "english": "Laos",
+      "profile": "lao",
+      "roots": [
+        "Lan",
+        "Savan",
+        "Nam",
+        "Champana",
+        "Phou",
+        "Kham"
+      ]
+    },
+    "LBN": {
+      "english": "Lebanon",
+      "profile": "arabic",
+      "roots": [
+        "Arz",
+        "Lubna",
+        "Qadisha",
+        "Bekaa",
+        "Cedran",
+        "Sidon"
+      ]
+    },
+    "LBR": {
+      "english": "Liberia",
+      "profile": "west_african",
+      "roots": [
+        "Cavalla",
+        "Ducor",
+        "Bomi",
+        "Mesurado",
+        "Nimbae",
+        "Lofa"
+      ]
+    },
+    "LBY": {
+      "english": "Libya",
+      "profile": "arabic",
+      "roots": [
+        "Fezzan",
+        "Akhdar",
+        "Sirte",
+        "Tadrart",
+        "Nafusa",
+        "Ghadames"
+      ]
+    },
+    "LIE": {
+      "english": "Liechtenstein",
+      "profile": "german",
+      "roots": [
+        "Rheintor",
+        "Schaan",
+        "Triesner",
+        "Valuna",
+        "Eschen",
+        "Falknis"
+      ]
+    },
+    "LKA": {
+      "english": "Sri Lanka",
+      "profile": "sinhala",
+      "roots": [
+        "Lankara",
+        "Serendi",
+        "Mahaweli",
+        "Ruhuna",
+        "Sigira",
+        "Nilwala"
+      ]
+    },
+    "LSO": {
+      "english": "Lesotho",
+      "profile": "southern_african",
+      "roots": [
+        "Maloti",
+        "Mohale",
+        "Senqu",
+        "Thaba",
+        "Mokhotlo",
+        "Leribe"
+      ]
+    },
+    "LTU": {
+      "english": "Lithuania",
+      "profile": "baltic",
+      "roots": [
+        "Baltara",
+        "Nemuna",
+        "Vilne",
+        "Neris",
+        "Auksta",
+        "Dzukija"
+      ]
+    },
+    "LUX": {
+      "english": "Luxembourg",
+      "profile": "french",
+      "roots": [
+        "Moselle",
+        "Alzette",
+        "Arlon",
+        "Velden",
+        "Wiltz",
+        "Clervaux"
+      ]
+    },
+    "LVA": {
+      "english": "Latvia",
+      "profile": "baltic",
+      "roots": [
+        "Daugava",
+        "Gauja",
+        "Kurzeme",
+        "Venta",
+        "Latgale",
+        "Abava"
+      ]
+    },
+    "MAR": {
+      "english": "Morocco",
+      "profile": "arabic",
+      "roots": [
+        "Atlas",
+        "Maghra",
+        "Tafilalt",
+        "Rifara",
+        "Souss",
+        "Moulouya"
+      ]
+    },
+    "MCO": {
+      "english": "Monaco",
+      "profile": "french",
+      "roots": [
+        "Roquebelle",
+        "Fontivelle",
+        "Larvotte",
+        "Monegara",
+        "Azurane",
+        "Portelle"
+      ]
+    },
+    "MDA": {
+      "english": "Moldova",
+      "profile": "romanian",
+      "roots": [
+        "Nistru",
+        "Codru",
+        "Prut",
+        "Orhei",
+        "Basarab",
+        "Milesti"
+      ]
+    },
+    "MDG": {
+      "english": "Madagascar",
+      "profile": "malagasy",
+      "roots": [
+        "Imerina",
+        "Alaotra",
+        "Menabe",
+        "Tsara",
+        "Anosy",
+        "Isalo"
+      ]
+    },
+    "MDV": {
+      "english": "Maldives",
+      "profile": "divehi",
+      "roots": [
+        "Dhivehi",
+        "Faru",
+        "Maalha",
+        "Ranveli",
+        "Dhon",
+        "Fen"
+      ]
+    },
+    "MEX": {
+      "english": "Mexico",
+      "profile": "spanish",
+      "roots": [
+        "Anahuac",
+        "Altomera",
+        "Chapara",
+        "Solteca",
+        "Xochira",
+        "Azular"
+      ]
+    },
+    "MHL": {
+      "english": "Marshall Islands",
+      "profile": "pacific",
+      "roots": [
+        "Majuro",
+        "Jaluit",
+        "Ailing",
+        "Arno",
+        "Maloelap",
+        "Ralik"
+      ]
+    },
+    "MKD": {
+      "english": "North Macedonia",
+      "profile": "slavic",
+      "roots": [
+        "Vardar",
+        "Pelagon",
+        "Shar",
+        "Prespa",
+        "Ohrida",
+        "Bistra"
+      ]
+    },
+    "MLI": {
+      "english": "Mali",
+      "profile": "francophone",
+      "roots": [
+        "Djoliba",
+        "Bamana",
+        "Dogon",
+        "Kaarta",
+        "Macina",
+        "Gourma"
+      ]
+    },
+    "MLT": {
+      "english": "Malta",
+      "profile": "maltese",
+      "roots": [
+        "Mellieha",
+        "Valetta",
+        "Ghawdex",
+        "Fidra",
+        "Cottonera",
+        "Manikata"
+      ]
+    },
+    "MMR": {
+      "english": "Myanmar",
+      "profile": "burmese",
+      "roots": [
+        "Thiri",
+        "Ayeya",
+        "Kanbawza",
+        "Shwe",
+        "Thanlwin",
+        "Yoma"
+      ]
+    },
+    "MNG": {
+      "english": "Mongolia",
+      "profile": "mongolian",
+      "roots": [
+        "Altai",
+        "Khulan",
+        "Orkhon",
+        "Tengeri",
+        "Khanga",
+        "Gobi"
+      ]
+    },
+    "MOZ": {
+      "english": "Mozambique",
+      "profile": "portuguese",
+      "roots": [
+        "Zambeze",
+        "Macua",
+        "Inhamba",
+        "Sofala",
+        "Niassa",
+        "Ruvuma"
+      ]
+    },
+    "MRT": {
+      "english": "Mauritania",
+      "profile": "arabic",
+      "roots": [
+        "Chinguetti",
+        "Adrar",
+        "Trarza",
+        "Tagant",
+        "Aoukar",
+        "Tijirit"
+      ]
+    },
+    "MUS": {
+      "english": "Mauritius",
+      "profile": "french",
+      "roots": [
+        "Morne",
+        "Rivazur",
+        "Savanne",
+        "Tamarel",
+        "Moka",
+        "Floreal"
+      ]
+    },
+    "MWI": {
+      "english": "Malawi",
+      "profile": "east_african",
+      "roots": [
+        "Nyasa",
+        "Shire",
+        "Mulanje",
+        "Liwonde",
+        "Dedza",
+        "Chilwa"
+      ]
+    },
+    "MYS": {
+      "english": "Malaysia",
+      "profile": "malay",
+      "roots": [
+        "Mutiara",
+        "Meranti",
+        "Kenanga",
+        "Cendana",
+        "Selaras",
+        "Langka"
+      ]
+    },
+    "NAM": {
+      "english": "Namibia",
+      "profile": "southern_african",
+      "roots": [
+        "Namib",
+        "Erongo",
+        "Kavango",
+        "Etosha",
+        "Auas",
+        "Khomas"
+      ]
+    },
+    "NER": {
+      "english": "Niger",
+      "profile": "francophone",
+      "roots": [
+        "Tenere",
+        "Azawak",
+        "Dallol",
+        "Ader",
+        "Tagazar",
+        "Damagaram"
+      ]
+    },
+    "NGA": {
+      "english": "Nigeria",
+      "profile": "west_african",
+      "roots": [
+        "Akinra",
+        "Nkem",
+        "Olorun",
+        "Savanna",
+        "Arewa",
+        "Idara"
+      ]
+    },
+    "NIC": {
+      "english": "Nicaragua",
+      "profile": "spanish",
+      "roots": [
+        "Nicara",
+        "Cocibol",
+        "Masaya",
+        "Matagalpa",
+        "Segovia",
+        "Chontales"
+      ]
+    },
+    "NLD": {
+      "english": "Netherlands",
+      "profile": "dutch",
+      "roots": [
+        "Veen",
+        "Meer",
+        "Noord",
+        "Dijk",
+        "Zee",
+        "Veld"
+      ]
+    },
+    "NOR": {
+      "english": "Norway",
+      "profile": "nordic",
+      "roots": [
+        "Fjell",
+        "Vester",
+        "Nordvik",
+        "Granvik",
+        "Sogne",
+        "Lof"
+      ]
+    },
+    "NPL": {
+      "english": "Nepal",
+      "profile": "nepali",
+      "roots": [
+        "Himala",
+        "Koshi",
+        "Karnali",
+        "Sagarmatha",
+        "Annapur",
+        "Gandaki"
+      ]
+    },
+    "NZL": {
+      "english": "New Zealand",
+      "profile": "british",
+      "roots": [
+        "Kowhai",
+        "Kauri",
+        "Aoraki",
+        "Rimu",
+        "Totara",
+        "Waipara"
+      ]
+    },
+    "OMN": {
+      "english": "Oman",
+      "profile": "arabic",
+      "roots": [
+        "Mazoon",
+        "Hajar",
+        "Dhofar",
+        "Samhan",
+        "Batinah",
+        "Qurum"
+      ]
+    },
+    "PAK": {
+      "english": "Pakistan",
+      "profile": "urdu",
+      "roots": [
+        "Mehrab",
+        "Ravi",
+        "Chenab",
+        "Karakor",
+        "Indus",
+        "Pakara"
+      ]
+    },
+    "PAN": {
+      "english": "Panama",
+      "profile": "spanish",
+      "roots": [
+        "Istmera",
+        "Darien",
+        "Chagres",
+        "Ancona",
+        "Azuero",
+        "Bayano"
+      ]
+    },
+    "PER": {
+      "english": "Peru",
+      "profile": "spanish",
+      "roots": [
+        "Andesora",
+        "Intimar",
+        "Urubam",
+        "Vilcana",
+        "Quilla",
+        "Maray"
+      ]
+    },
+    "PHL": {
+      "english": "Philippines",
+      "profile": "filipino",
+      "roots": [
+        "Maharlika",
+        "Tala",
+        "Luntian",
+        "Mayumi",
+        "Amihan",
+        "Silangan"
+      ]
+    },
+    "PNG": {
+      "english": "Papua New Guinea",
+      "profile": "pacific",
+      "roots": [
+        "Kokoda",
+        "Sepik",
+        "Huon",
+        "Markham",
+        "Kikori",
+        "Morobe"
+      ]
+    },
+    "POL": {
+      "english": "Poland",
+      "profile": "polish",
+      "roots": [
+        "Wisla",
+        "Mazur",
+        "Odran",
+        "Baltor",
+        "Warta",
+        "Lubora"
+      ]
+    },
+    "PRK": {
+      "english": "North Korea",
+      "profile": "korean",
+      "roots": [
+        "Paekdu",
+        "Taedong",
+        "Chollim",
+        "Koryo",
+        "Ryong",
+        "Nampho"
+      ]
+    },
+    "PRT": {
+      "english": "Portugal",
+      "profile": "portuguese",
+      "roots": [
+        "Lusara",
+        "Alvoria",
+        "Doural",
+        "Mondego",
+        "Azule",
+        "Tavir"
+      ]
+    },
+    "PRY": {
+      "english": "Paraguay",
+      "profile": "spanish",
+      "roots": [
+        "Guaira",
+        "Itapua",
+        "Paranae",
+        "Amambay",
+        "Ybyra",
+        "Tebicuary"
+      ]
+    },
+    "QAT": {
+      "english": "Qatar",
+      "profile": "arabic",
+      "roots": [
+        "Lusail",
+        "Murjan",
+        "Zubara",
+        "Ruwais",
+        "Rawdat",
+        "Mesaieed"
+      ]
+    },
+    "ROU": {
+      "english": "Romania",
+      "profile": "romanian",
+      "roots": [
+        "Carpat",
+        "Dunarea",
+        "Mures",
+        "Oltina",
+        "Ardeal",
+        "Maramur"
+      ]
+    },
+    "RUS": {
+      "english": "Russia",
+      "profile": "russian",
+      "roots": [
+        "Volgar",
+        "Sever",
+        "Sibira",
+        "Ural",
+        "Vostok",
+        "Taiga"
+      ]
+    },
+    "RWA": {
+      "english": "Rwanda",
+      "profile": "east_african",
+      "roots": [
+        "Imena",
+        "Akagera",
+        "Nyungwe",
+        "Kivu",
+        "Virunga",
+        "Umucyo"
+      ]
+    },
+    "SAU": {
+      "english": "Saudi Arabia",
+      "profile": "arabic",
+      "roots": [
+        "Najd",
+        "Hijaz",
+        "Durrah",
+        "Asir",
+        "Yamama",
+        "Safwa"
+      ]
+    },
+    "SDN": {
+      "english": "Sudan",
+      "profile": "arabic",
+      "roots": [
+        "Nubia",
+        "Kordofan",
+        "Sennar",
+        "Atbara",
+        "Jebel",
+        "Kassala"
+      ]
+    },
+    "SEN": {
+      "english": "Senegal",
+      "profile": "francophone",
+      "roots": [
+        "Teranga",
+        "Saloum",
+        "Cayor",
+        "Foutara",
+        "Niayes",
+        "Baol"
+      ]
+    },
+    "SGP": {
+      "english": "Singapore",
+      "profile": "malay",
+      "roots": [
+        "Temara",
+        "Seraya",
+        "Lionmere",
+        "Bukit",
+        "Keppelara",
+        "Merlian"
+      ]
+    },
+    "SLB": {
+      "english": "Solomon Islands",
+      "profile": "pacific",
+      "roots": [
+        "Honiara",
+        "Malaita",
+        "Makira",
+        "Isabel",
+        "Choiseul",
+        "Rennell"
+      ]
+    },
+    "SLE": {
+      "english": "Sierra Leone",
+      "profile": "west_african",
+      "roots": [
+        "Rokel",
+        "Kambui",
+        "Moa",
+        "Seli",
+        "Sherbro",
+        "Tiwai"
+      ]
+    },
+    "SLV": {
+      "english": "El Salvador",
+      "profile": "spanish",
+      "roots": [
+        "Cuscatla",
+        "Lempa",
+        "Izalco",
+        "Coatepeque",
+        "Apaneca",
+        "Chaparra"
+      ]
+    },
+    "SOM": {
+      "english": "Somalia",
+      "profile": "somali",
+      "roots": [
+        "Geeska",
+        "Jubba",
+        "Shabelle",
+        "Nugaal",
+        "Banaadir",
+        "Dalmar"
+      ]
+    },
+    "SRB": {
+      "english": "Serbia",
+      "profile": "slavic",
+      "roots": [
+        "Morav",
+        "Sumadija",
+        "Timok",
+        "Avala",
+        "Tara",
+        "Kolubara"
+      ]
+    },
+    "SSD": {
+      "english": "South Sudan",
+      "profile": "east_african",
+      "roots": [
+        "Sudd",
+        "Bahr",
+        "Sobat",
+        "Imatong",
+        "Torit",
+        "Lol"
+      ]
+    },
+    "SUR": {
+      "english": "Suriname",
+      "profile": "dutch",
+      "roots": [
+        "Saramacca",
+        "Marowijne",
+        "Commewijne",
+        "Coppename",
+        "Brokopon",
+        "Tapanahony"
+      ]
+    },
+    "SVK": {
+      "english": "Slovakia",
+      "profile": "czech",
+      "roots": [
+        "Tatra",
+        "Vah",
+        "Hron",
+        "Spis",
+        "Nitra",
+        "Orava"
+      ]
+    },
+    "SVN": {
+      "english": "Slovenia",
+      "profile": "slavic",
+      "roots": [
+        "Triglav",
+        "Drava",
+        "Socar",
+        "Kras",
+        "Savinja",
+        "Karavank"
+      ]
+    },
+    "SWE": {
+      "english": "Sweden",
+      "profile": "nordic",
+      "roots": [
+        "Svea",
+        "Bjork",
+        "Sundby",
+        "Dalar",
+        "Skara",
+        "Malar"
+      ]
+    },
+    "SWZ": {
+      "english": "Eswatini",
+      "profile": "southern_african",
+      "roots": [
+        "Lubombo",
+        "Ngwena",
+        "Usutu",
+        "Mlilwane",
+        "Malolotja",
+        "Mbabane"
+      ]
+    },
+    "SYR": {
+      "english": "Syria",
+      "profile": "arabic",
+      "roots": [
+        "Sham",
+        "Orontes",
+        "Tadmur",
+        "Jazira",
+        "Ghouta",
+        "Barada"
+      ]
+    },
+    "TCD": {
+      "english": "Chad",
+      "profile": "francophone",
+      "roots": [
+        "Kanem",
+        "Chari",
+        "Logone",
+        "Ennedi",
+        "Ouaddai",
+        "Borkou"
+      ]
+    },
+    "TGO": {
+      "english": "Togo",
+      "profile": "francophone",
+      "roots": [
+        "Tamberma",
+        "Aledjo",
+        "Aniere",
+        "Mono",
+        "Agou",
+        "Kara"
+      ]
+    },
+    "THA": {
+      "english": "Thailand",
+      "profile": "thai",
+      "roots": [
+        "Siam",
+        "Aruna",
+        "Chao",
+        "Phraya",
+        "Sukhara",
+        "Thara"
+      ]
+    },
+    "TJK": {
+      "english": "Tajikistan",
+      "profile": "persian",
+      "roots": [
+        "Somon",
+        "Varzob",
+        "Panj",
+        "Zarafshon",
+        "Hisor",
+        "Iskandar"
+      ]
+    },
+    "TKM": {
+      "english": "Turkmenistan",
+      "profile": "turkic",
+      "roots": [
+        "Akhal",
+        "Karakum",
+        "Murgab",
+        "Altynar",
+        "Kopet",
+        "Uzboy"
+      ]
+    },
+    "TLS": {
+      "english": "Timor-Leste",
+      "profile": "portuguese",
+      "roots": [
+        "Lorosae",
+        "Ramelau",
+        "Manatuto",
+        "Lautem",
+        "Maubere",
+        "Ermera"
+      ]
+    },
+    "TTO": {
+      "english": "Trinidad and Tobago",
+      "profile": "caribbean",
+      "roots": [
+        "Iere",
+        "Caroni",
+        "Nariva",
+        "Tobara",
+        "Mayaro",
+        "Maraval"
+      ]
+    },
+    "TUN": {
+      "english": "Tunisia",
+      "profile": "arabic",
+      "roots": [
+        "Ifriqiya",
+        "Carthara",
+        "Medjerda",
+        "Sahel",
+        "Byrsa",
+        "Kerken"
+      ]
+    },
+    "TUR": {
+      "english": "Turkey",
+      "profile": "turkish",
+      "roots": [
+        "Anadolu",
+        "Demirkaya",
+        "Akyel",
+        "Erguvan",
+        "Yildiran",
+        "Altinsu"
+      ]
+    },
+    "TZA": {
+      "english": "Tanzania",
+      "profile": "swahili",
+      "roots": [
+        "Kilima",
+        "Seren",
+        "Usambara",
+        "Ngorora",
+        "Manyara",
+        "Ruvura"
+      ]
+    },
+    "UGA": {
+      "english": "Uganda",
+      "profile": "east_african",
+      "roots": [
+        "Rwenzori",
+        "Buganda",
+        "Bunyoro",
+        "Kigezi",
+        "Elgon",
+        "Busoga"
+      ]
+    },
+    "UKR": {
+      "english": "Ukraine",
+      "profile": "ukrainian",
+      "roots": [
+        "Dnipro",
+        "Karpaty",
+        "Podil",
+        "Sloboda",
+        "Tavria",
+        "Volyn"
+      ]
+    },
+    "URY": {
+      "english": "Uruguay",
+      "profile": "spanish",
+      "roots": [
+        "Oriental",
+        "Celestia",
+        "Charrua",
+        "Arapey",
+        "Queguay",
+        "Yaguari"
+      ]
+    },
+    "USA": {
+      "english": "United States",
+      "profile": "american",
+      "roots": [
+        "Westmere",
+        "Ashbrook",
+        "Crestford",
+        "Redstone",
+        "Oakwell",
+        "Fairhaven"
+      ]
+    },
+    "UZB": {
+      "english": "Uzbekistan",
+      "profile": "turkic",
+      "roots": [
+        "Zarafshan",
+        "Samar",
+        "Turanar",
+        "Fargona",
+        "Chirchiq",
+        "Navruz"
+      ]
+    },
+    "VEN": {
+      "english": "Venezuela",
+      "profile": "spanish",
+      "roots": [
+        "Orinora",
+        "Caravela",
+        "Avilara",
+        "Guayana",
+        "Tepuy",
+        "Maracay"
+      ]
+    },
+    "VNM": {
+      "english": "Vietnam",
+      "profile": "vietnamese",
+      "roots": [
+        "Viet",
+        "Minh",
+        "An",
+        "Thanh",
+        "Phu",
+        "Longviet"
+      ]
+    },
+    "YEM": {
+      "english": "Yemen",
+      "profile": "arabic",
+      "roots": [
+        "Saba",
+        "Hadramawt",
+        "Marib",
+        "Tihama",
+        "Mahra",
+        "Raymah"
+      ]
+    },
+    "ZAF": {
+      "english": "South Africa",
+      "profile": "southern_african",
+      "roots": [
+        "Mzanzi",
+        "Karoo",
+        "Highveld",
+        "Limpora",
+        "Umoya",
+        "Cedarkop"
+      ]
+    },
+    "ZMB": {
+      "english": "Zambia",
+      "profile": "southern_african",
+      "roots": [
+        "Zambez",
+        "Kafue",
+        "Luangwa",
+        "Mukuba",
+        "Muchinga",
+        "Kalambo"
+      ]
+    },
+    "ZWE": {
+      "english": "Zimbabwe",
+      "profile": "southern_african",
+      "roots": [
+        "Dziva",
+        "Matopo",
+        "Manyame",
+        "Nyangae",
+        "Mazowe",
+        "Save"
+      ]
+    }
+  }
+}

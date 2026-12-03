@@ -1,0 +1,200 @@
+{
+  "replacements": [
+    [
+      "ACHTUNG - EILMELDUNG",
+      "ALERT - BREAKING NEWS"
+    ],
+    [
+      "ZENTRALBANK-ENTSCHEID & NOTENBANK-BILANZEN",
+      "CENTRAL BANK DECISION & BALANCE SHEETS"
+    ],
+    [
+      "ZENTRALBANK-ENTSCHEID",
+      "CENTRAL BANK DECISION"
+    ],
+    [
+      "MONATLICHER WIRTSCHAFTSBERICHT",
+      "MONTHLY ECONOMIC REPORT"
+    ],
+    [
+      "KUPON-AUSZAHLUNG",
+      "COUPON PAYMENT"
+    ],
+    [
+      "STAATSANLEIHE",
+      "GOVERNMENT BOND"
+    ],
+    [
+      "AKTIENANLEIHE",
+      "CORPORATE BOND"
+    ],
+    [
+      "RATING-AUSFALL",
+      "RATING DEFAULT"
+    ],
+    [
+      "Leitzins",
+      "Policy rate"
+    ],
+    [
+      "ERHOEHT",
+      "RAISED"
+    ],
+    [
+      "ERHÖHT",
+      "RAISED"
+    ],
+    [
+      "ERHÃ–HT",
+      "RAISED"
+    ],
+    [
+      "GESENKT",
+      "CUT"
+    ],
+    [
+      "KONSTANT",
+      "UNCHANGED"
+    ],
+    [
+      " auf ",
+      " to "
+    ],
+    [
+      " bei ",
+      " at "
+    ],
+    [
+      "Bilanz",
+      "balance sheet"
+    ],
+    [
+      "ausgeweitet",
+      "expanded"
+    ],
+    [
+      "verkürzt",
+      "reduced"
+    ],
+    [
+      "verkÃ¼rzt",
+      "reduced"
+    ],
+    [
+      "Mrd.",
+      "B"
+    ],
+    [
+      "BIP",
+      "GDP"
+    ],
+    [
+      "Inf",
+      "CPI"
+    ],
+    [
+      "Alo",
+      "Unemp."
+    ],
+    [
+      "GENERALSTREIK & UNRUHEN",
+      "GENERAL STRIKE & CIVIL UNREST"
+    ],
+    [
+      "GENERALSTREIK",
+      "GENERAL STRIKE"
+    ],
+    [
+      "GEOPOLITISCHER KONFLIKT",
+      "GEOPOLITICAL CONFLICT"
+    ],
+    [
+      "LIEFERENGPASS & EMBARGO",
+      "SUPPLY SHORTAGE & EMBARGO"
+    ],
+    [
+      "Massive Generalstreiks legen Infrastruktur und Fabriken",
+      "Massive general strikes paralyze infrastructure and factories"
+    ],
+    [
+      " lahm",
+      ""
+    ],
+    [
+      "Schwere geopolitische Spannungen zwischen",
+      "Severe geopolitical tensions between"
+    ],
+    [
+      "Ein Lieferengpass erschuettert",
+      "A supply shortage disrupts"
+    ],
+    [
+      "geschlossen",
+      "closed"
+    ],
+    [
+      "Das Sonderereignis",
+      "The special event"
+    ],
+    [
+      "ist beendet",
+      "has ended"
+    ],
+    [
+      "für",
+      "for"
+    ],
+    [
+      "fÃ¼r",
+      "for"
+    ],
+    [
+      "erhalten",
+      "received"
+    ],
+    [
+      "Halbjährlicher Zins",
+      "Semiannual interest"
+    ],
+    [
+      "HalbjÃ¤hrlicher Zins",
+      "Semiannual interest"
+    ],
+    [
+      "nach Laufzeitende zu 100% zurückgezahlt",
+      "matured and was repaid at 100%"
+    ],
+    [
+      "nach Laufzeitende zu 100% zurÃ¼ckgezahlt",
+      "matured and was repaid at 100%"
+    ],
+    [
+      "ist insolvent",
+      "has defaulted"
+    ],
+    [
+      "Der Nominalwert von",
+      "The principal amount of"
+    ],
+    [
+      "ist komplett verloren",
+      "was lost completely"
+    ],
+    [
+      "erfolgreich beendet",
+      "matured successfully"
+    ],
+    [
+      "Nominalwert von",
+      "Principal amount of"
+    ],
+    [
+      "zu 100% erstattet",
+      "was repaid at 100%"
+    ]
+  ],
+  "exact": {
+    "MARGIN CALL: Dein Nettovermoegen ist aufgebraucht.": "MARGIN CALL: Your net worth is depleted.",
+    "MARGIN CALL: Dein Nettovermögen ist aufgebraucht.": "MARGIN CALL: Your net worth is depleted."
+  }
+}

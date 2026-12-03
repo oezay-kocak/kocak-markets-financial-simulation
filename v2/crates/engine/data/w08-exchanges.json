@@ -1,0 +1,1172 @@
+{
+  "version": 1,
+  "source": {
+    "version": "2026.6",
+    "url": "https://files.pythonhosted.org/packages/0a/66/9a06c2227fedfd4919f0eaaa8b94377d9730882a7e4f95823c9a331ab5e1/tzdata-2026.6-py2.py3-none-any.whl",
+    "sha256": "0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec"
+  },
+  "standard_offset_reference": "2026-01-15",
+  "summer_time": false,
+  "open_minute": 540,
+  "close_minute": 1020,
+  "countries": [
+    {
+      "country": "Afghanistan",
+      "iso": "AFG",
+      "zone": "Asia/Kabul",
+      "offset_minutes": 270
+    },
+    {
+      "country": "Angola",
+      "iso": "AGO",
+      "zone": "Africa/Luanda",
+      "offset_minutes": 60
+    },
+    {
+      "country": "Albanien",
+      "iso": "ALB",
+      "zone": "Europe/Tirane",
+      "offset_minutes": 60
+    },
+    {
+      "country": "Andorra",
+      "iso": "AND",
+      "zone": "Europe/Andorra",
+      "offset_minutes": 60
+    },
+    {
+      "country": "Vereinigte Arabische Emirate",
+      "iso": "ARE",
+      "zone": "Asia/Dubai",
+      "offset_minutes": 240
+    },
+    {
+      "country": "Argentinien",
+      "iso": "ARG",
+      "zone": "America/Argentina/Buenos_Aires",
+      "offset_minutes": -180
+    },
+    {
+      "country": "Armenien",
+      "iso": "ARM",
+      "zone": "Asia/Yerevan",
+      "offset_minutes": 240
+    },
+    {
+      "country": "Antigua und Barbuda",
+      "iso": "ATG",
+      "zone": "America/Antigua",
+      "offset_minutes": -240
+    },
+    {
+      "country": "Australien",
+      "iso": "AUS",
+      "zone": "Australia/Sydney",
+      "offset_minutes": 600
+    },
+    {
+      "country": "Österreich",
+      "iso": "AUT",
+      "zone": "Europe/Vienna",
+      "offset_minutes": 60
+    },
+    {
+      "country": "Aserbaidschan",
+      "iso": "AZE",
+      "zone": "Asia/Baku",
+      "offset_minutes": 240
+    },
+    {
+      "country": "Burundi",
+      "iso": "BDI",
+      "zone": "Africa/Bujumbura",
+      "offset_minutes": 120
+    },
+    {
+      "country": "Belgien",
+      "iso": "BEL",
+      "zone": "Europe/Brussels",
+      "offset_minutes": 60
+    },
+    {
+      "country": "Benin",
+      "iso": "BEN",
+      "zone": "Africa/Porto-Novo",
+      "offset_minutes": 60
+    },
+    {
+      "country": "Burkina Faso",
+      "iso": "BFA",
+      "zone": "Africa/Ouagadougou",
+      "offset_minutes": 0
+    },
+    {
+      "country": "Bangladesch",
+      "iso": "BGD",
+      "zone": "Asia/Dhaka",
+      "offset_minutes": 360
+    },
+    {
+      "country": "Bulgarien",
+      "iso": "BGR",
+      "zone": "Europe/Sofia",
+      "offset_minutes": 120
+    },
+    {
+      "country": "Bahrain",
+      "iso": "BHR",
+      "zone": "Asia/Bahrain",
+      "offset_minutes": 180
+    },
+    {
+      "country": "Bahamas",
+      "iso": "BHS",
+      "zone": "America/Nassau",
+      "offset_minutes": -300
+    },
+    {
+      "country": "Bosnien und Herzegowina",
+      "iso": "BIH",
+      "zone": "Europe/Sarajevo",
+      "offset_minutes": 60
+    },
+    {
+      "country": "Belarus",
+      "iso": "BLR",
+      "zone": "Europe/Minsk",
+      "offset_minutes": 180
+    },
+    {
+      "country": "Belize",
+      "iso": "BLZ",
+      "zone": "America/Belize",
+      "offset_minutes": -360
+    },
+    {
+      "country": "Bolivien",
+      "iso": "BOL",
+      "zone": "America/La_Paz",
+      "offset_minutes": -240
+    },
+    {
+      "country": "Brasilien",
+      "iso": "BRA",
+      "zone": "America/Sao_Paulo",
+      "offset_minutes": -180
+    },
+    {
+      "country": "Barbados",
+      "iso": "BRB",
+      "zone": "America/Barbados",
+      "offset_minutes": -240
+    },
+    {
+      "country": "Brunei",
+      "iso": "BRN",
+      "zone": "Asia/Brunei",
+      "offset_minutes": 480
+    },
+    {
+      "country": "Bhutan",
+      "iso": "BTN",
+      "zone": "Asia/Thimphu",
+      "offset_minutes": 360
+    },
+    {
+      "country": "Botswana",
+      "iso": "BWA",
+      "zone": "Africa/Gaborone",
+      "offset_minutes": 120
+    },
+    {
+      "country": "Zentralafrikanische Republik",
+      "iso": "CAF",
+      "zone": "Africa/Bangui",
+      "offset_minutes": 60
+    },
+    {
+      "country": "Kanada",
+      "iso": "CAN",
+      "zone": "America/Toronto",
+      "offset_minutes": -300
+    },
+    {
+      "country": "Schweiz",
+      "iso": "CHE",
+      "zone": "Europe/Zurich",
+      "offset_minutes": 60
+    },
+    {
+      "country": "Chile",
+      "iso": "CHL",
+      "zone": "America/Santiago",
+      "offset_minutes": -240
+    },
+    {
+      "country": "China",
+      "iso": "CHN",
+      "zone": "Asia/Shanghai",
+      "offset_minutes": 480
+    },
+    {
+      "country": "Côte d'Ivoire",
+      "iso": "CIV",
+      "zone": "Africa/Abidjan",
+      "offset_minutes": 0
+    },
+    {
+      "country": "Kamerun",
+      "iso": "CMR",
+      "zone": "Africa/Douala",
+      "offset_minutes": 60
+    },
+    {
+      "country": "Kongo (Dem. Rep.)",
+      "iso": "COD",
+      "zone": "Africa/Kinshasa",
+      "offset_minutes": 60
+    },
+    {
+      "country": "Kongo",
+      "iso": "COG",
+      "zone": "Africa/Brazzaville",
+      "offset_minutes": 60
+    },
+    {
+      "country": "Kolumbien",
+      "iso": "COL",
+      "zone": "America/Bogota",
+      "offset_minutes": -300
+    },
+    {
+      "country": "Komoren",
+      "iso": "COM",
+      "zone": "Indian/Comoro",
+      "offset_minutes": 180
+    },
+    {
+      "country": "Kap Verde",
+      "iso": "CPV",
+      "zone": "Atlantic/Cape_Verde",
+      "offset_minutes": -60
+    },
+    {
+      "country": "Costa Rica",
+      "iso": "CRI",
+      "zone": "America/Costa_Rica",
+      "offset_minutes": -360
+    },
+    {
+      "country": "Kuba",
+      "iso": "CUB",
+      "zone": "America/Havana",
+      "offset_minutes": -300
+    },
+    {
+      "country": "Zypern",
+      "iso": "CYP",
+      "zone": "Asia/Nicosia",
+      "offset_minutes": 120
+    },
+    {
+      "country": "Tschechien",
+      "iso": "CZE",
+      "zone": "Europe/Prague",
+      "offset_minutes": 60
+    },
+    {
+      "country": "Deutschland",
+      "iso": "DEU",
+      "zone": "Europe/Berlin",
+      "offset_minutes": 60
+    },
+    {
+      "country": "Dschibuti",
+      "iso": "DJI",
+      "zone": "Africa/Djibouti",
+      "offset_minutes": 180
+    },
+    {
+      "country": "Dominica",
+      "iso": "DMA",
+      "zone": "America/Dominica",
+      "offset_minutes": -240
+    },
+    {
+      "country": "Dänemark",
+      "iso": "DNK",
+      "zone": "Europe/Copenhagen",
+      "offset_minutes": 60
+    },
+    {
+      "country": "Dominikanische Republik",
+      "iso": "DOM",
+      "zone": "America/Santo_Domingo",
+      "offset_minutes": -240
+    },
+    {
+      "country": "Algerien",
+      "iso": "DZA",
+      "zone": "Africa/Algiers",
+      "offset_minutes": 60
+    },
+    {
+      "country": "Ecuador",
+      "iso": "ECU",
+      "zone": "America/Guayaquil",
+      "offset_minutes": -300
+    },
+    {
+      "country": "Ägypten",
+      "iso": "EGY",
+      "zone": "Africa/Cairo",
+      "offset_minutes": 120
+    },
+    {
+      "country": "Eritrea",
+      "iso": "ERI",
+      "zone": "Africa/Asmara",
+      "offset_minutes": 180
+    },
+    {
+      "country": "Spanien",
+      "iso": "ESP",
+      "zone": "Europe/Madrid",
+      "offset_minutes": 60
+    },
+    {
+      "country": "Estland",
+      "iso": "EST",
+      "zone": "Europe/Tallinn",
+      "offset_minutes": 120
+    },
+    {
+      "country": "Äthiopien",
+      "iso": "ETH",
+      "zone": "Africa/Addis_Ababa",
+      "offset_minutes": 180
+    },
+    {
+      "country": "Finnland",
+      "iso": "FIN",
+      "zone": "Europe/Helsinki",
+      "offset_minutes": 120
+    },
+    {
+      "country": "Fidschi",
+      "iso": "FJI",
+      "zone": "Pacific/Fiji",
+      "offset_minutes": 720
+    },
+    {
+      "country": "Frankreich",
+      "iso": "FRA",
+      "zone": "Europe/Paris",
+      "offset_minutes": 60
+    },
+    {
+      "country": "Mikronesien",
+      "iso": "FSM",
+      "zone": "Pacific/Pohnpei",
+      "offset_minutes": 660
+    },
+    {
+      "country": "Gabun",
+      "iso": "GAB",
+      "zone": "Africa/Libreville",
+      "offset_minutes": 60
+    },
+    {
+      "country": "Vereinigtes Königreich",
+      "iso": "GBR",
+      "zone": "Europe/London",
+      "offset_minutes": 0
+    },
+    {
+      "country": "Georgien",
+      "iso": "GEO",
+      "zone": "Asia/Tbilisi",
+      "offset_minutes": 240
+    },
+    {
+      "country": "Ghana",
+      "iso": "GHA",
+      "zone": "Africa/Accra",
+      "offset_minutes": 0
+    },
+    {
+      "country": "Guinea",
+      "iso": "GIN",
+      "zone": "Africa/Conakry",
+      "offset_minutes": 0
+    },
+    {
+      "country": "Gambia",
+      "iso": "GMB",
+      "zone": "Africa/Banjul",
+      "offset_minutes": 0
+    },
+    {
+      "country": "Guinea-Bissau",
+      "iso": "GNB",
+      "zone": "Africa/Bissau",
+      "offset_minutes": 0
+    },
+    {
+      "country": "Äquatorialguinea",
+      "iso": "GNQ",
+      "zone": "Africa/Malabo",
+      "offset_minutes": 60
+    },
+    {
+      "country": "Griechenland",
+      "iso": "GRC",
+      "zone": "Europe/Athens",
+      "offset_minutes": 120
+    },
+    {
+      "country": "Grenada",
+      "iso": "GRD",
+      "zone": "America/Grenada",
+      "offset_minutes": -240
+    },
+    {
+      "country": "Guatemala",
+      "iso": "GTM",
+      "zone": "America/Guatemala",
+      "offset_minutes": -360
+    },
+    {
+      "country": "Guyana",
+      "iso": "GUY",
+      "zone": "America/Guyana",
+      "offset_minutes": -240
+    },
+    {
+      "country": "Honduras",
+      "iso": "HND",
+      "zone": "America/Tegucigalpa",
+      "offset_minutes": -360
+    },
+    {
+      "country": "Kroatien",
+      "iso": "HRV",
+      "zone": "Europe/Zagreb",
+      "offset_minutes": 60
+    },
+    {
+      "country": "Haiti",
+      "iso": "HTI",
+      "zone": "America/Port-au-Prince",
+      "offset_minutes": -300
+    },
+    {
+      "country": "Ungarn",
+      "iso": "HUN",
+      "zone": "Europe/Budapest",
+      "offset_minutes": 60
+    },
+    {
+      "country": "Indonesien",
+      "iso": "IDN",
+      "zone": "Asia/Jakarta",
+      "offset_minutes": 420
+    },
+    {
+      "country": "Indien",
+      "iso": "IND",
+      "zone": "Asia/Kolkata",
+      "offset_minutes": 330
+    },
+    {
+      "country": "Irland",
+      "iso": "IRL",
+      "zone": "Europe/Dublin",
+      "offset_minutes": 60
+    },
+    {
+      "country": "Iran",
+      "iso": "IRN",
+      "zone": "Asia/Tehran",
+      "offset_minutes": 210
+    },
+    {
+      "country": "Irak",
+      "iso": "IRQ",
+      "zone": "Asia/Baghdad",
+      "offset_minutes": 180
+    },
+    {
+      "country": "Island",
+      "iso": "ISL",
+      "zone": "Atlantic/Reykjavik",
+      "offset_minutes": 0
+    },
+    {
+      "country": "Israel",
+      "iso": "ISR",
+      "zone": "Asia/Jerusalem",
+      "offset_minutes": 120
+    },
+    {
+      "country": "Italien",
+      "iso": "ITA",
+      "zone": "Europe/Rome",
+      "offset_minutes": 60
+    },
+    {
+      "country": "Jamaika",
+      "iso": "JAM",
+      "zone": "America/Jamaica",
+      "offset_minutes": -300
+    },
+    {
+      "country": "Jordanien",
+      "iso": "JOR",
+      "zone": "Asia/Amman",
+      "offset_minutes": 180
+    },
+    {
+      "country": "Japan",
+      "iso": "JPN",
+      "zone": "Asia/Tokyo",
+      "offset_minutes": 540
+    },
+    {
+      "country": "Kasachstan",
+      "iso": "KAZ",
+      "zone": "Asia/Almaty",
+      "offset_minutes": 300
+    },
+    {
+      "country": "Kenia",
+      "iso": "KEN",
+      "zone": "Africa/Nairobi",
+      "offset_minutes": 180
+    },
+    {
+      "country": "Kirgisistan",
+      "iso": "KGZ",
+      "zone": "Asia/Bishkek",
+      "offset_minutes": 360
+    },
+    {
+      "country": "Kambodscha",
+      "iso": "KHM",
+      "zone": "Asia/Phnom_Penh",
+      "offset_minutes": 420
+    },
+    {
+      "country": "Kiribati",
+      "iso": "KIR",
+      "zone": "Pacific/Tarawa",
+      "offset_minutes": 720
+    },
+    {
+      "country": "St. Kitts und Nevis",
+      "iso": "KNA",
+      "zone": "America/St_Kitts",
+      "offset_minutes": -240
+    },
+    {
+      "country": "Südkorea",
+      "iso": "KOR",
+      "zone": "Asia/Seoul",
+      "offset_minutes": 540
+    },
+    {
+      "country": "Kuwait",
+      "iso": "KWT",
+      "zone": "Asia/Kuwait",
+      "offset_minutes": 180
+    },
+    {
+      "country": "Laos",
+      "iso": "LAO",
+      "zone": "Asia/Vientiane",
+      "offset_minutes": 420
+    },
+    {
+      "country": "Libanon",
+      "iso": "LBN",
+      "zone": "Asia/Beirut",
+      "offset_minutes": 120
+    },
+    {
+      "country": "Liberia",
+      "iso": "LBR",
+      "zone": "Africa/Monrovia",
+      "offset_minutes": 0
+    },
+    {
+      "country": "Libyen",
+      "iso": "LBY",
+      "zone": "Africa/Tripoli",
+      "offset_minutes": 120
+    },
+    {
+      "country": "St. Lucia",
+      "iso": "LCA",
+      "zone": "America/St_Lucia",
+      "offset_minutes": -240
+    },
+    {
+      "country": "Liechtenstein",
+      "iso": "LIE",
+      "zone": "Europe/Vaduz",
+      "offset_minutes": 60
+    },
+    {
+      "country": "Sri Lanka",
+      "iso": "LKA",
+      "zone": "Asia/Colombo",
+      "offset_minutes": 330
+    },
+    {
+      "country": "Lesotho",
+      "iso": "LSO",
+      "zone": "Africa/Maseru",
+      "offset_minutes": 120
+    },
+    {
+      "country": "Litauen",
+      "iso": "LTU",
+      "zone": "Europe/Vilnius",
+      "offset_minutes": 120
+    },
+    {
+      "country": "Luxemburg",
+      "iso": "LUX",
+      "zone": "Europe/Luxembourg",
+      "offset_minutes": 60
+    },
+    {
+      "country": "Lettland",
+      "iso": "LVA",
+      "zone": "Europe/Riga",
+      "offset_minutes": 120
+    },
+    {
+      "country": "Marokko",
+      "iso": "MAR",
+      "zone": "Africa/Casablanca",
+      "offset_minutes": 60
+    },
+    {
+      "country": "Monaco",
+      "iso": "MCO",
+      "zone": "Europe/Monaco",
+      "offset_minutes": 60
+    },
+    {
+      "country": "Moldawien",
+      "iso": "MDA",
+      "zone": "Europe/Chisinau",
+      "offset_minutes": 120
+    },
+    {
+      "country": "Madagaskar",
+      "iso": "MDG",
+      "zone": "Indian/Antananarivo",
+      "offset_minutes": 180
+    },
+    {
+      "country": "Malediven",
+      "iso": "MDV",
+      "zone": "Indian/Maldives",
+      "offset_minutes": 300
+    },
+    {
+      "country": "Mexiko",
+      "iso": "MEX",
+      "zone": "America/Mexico_City",
+      "offset_minutes": -360
+    },
+    {
+      "country": "Marshallinseln",
+      "iso": "MHL",
+      "zone": "Pacific/Majuro",
+      "offset_minutes": 720
+    },
+    {
+      "country": "Nordmazedonien",
+      "iso": "MKD",
+      "zone": "Europe/Skopje",
+      "offset_minutes": 60
+    },
+    {
+      "country": "Mali",
+      "iso": "MLI",
+      "zone": "Africa/Bamako",
+      "offset_minutes": 0
+    },
+    {
+      "country": "Malta",
+      "iso": "MLT",
+      "zone": "Europe/Malta",
+      "offset_minutes": 60
+    },
+    {
+      "country": "Myanmar",
+      "iso": "MMR",
+      "zone": "Asia/Yangon",
+      "offset_minutes": 390
+    },
+    {
+      "country": "Montenegro",
+      "iso": "MNE",
+      "zone": "Europe/Podgorica",
+      "offset_minutes": 60
+    },
+    {
+      "country": "Mongolei",
+      "iso": "MNG",
+      "zone": "Asia/Ulaanbaatar",
+      "offset_minutes": 480
+    },
+    {
+      "country": "Mosambik",
+      "iso": "MOZ",
+      "zone": "Africa/Maputo",
+      "offset_minutes": 120
+    },
+    {
+      "country": "Mauretanien",
+      "iso": "MRT",
+      "zone": "Africa/Nouakchott",
+      "offset_minutes": 0
+    },
+    {
+      "country": "Mauritius",
+      "iso": "MUS",
+      "zone": "Indian/Mauritius",
+      "offset_minutes": 240
+    },
+    {
+      "country": "Malawi",
+      "iso": "MWI",
+      "zone": "Africa/Blantyre",
+      "offset_minutes": 120
+    },
+    {
+      "country": "Malaysia",
+      "iso": "MYS",
+      "zone": "Asia/Kuala_Lumpur",
+      "offset_minutes": 480
+    },
+    {
+      "country": "Namibia",
+      "iso": "NAM",
+      "zone": "Africa/Windhoek",
+      "offset_minutes": 120
+    },
+    {
+      "country": "Niger",
+      "iso": "NER",
+      "zone": "Africa/Niamey",
+      "offset_minutes": 60
+    },
+    {
+      "country": "Nigeria",
+      "iso": "NGA",
+      "zone": "Africa/Lagos",
+      "offset_minutes": 60
+    },
+    {
+      "country": "Nicaragua",
+      "iso": "NIC",
+      "zone": "America/Managua",
+      "offset_minutes": -360
+    },
+    {
+      "country": "Niederlande",
+      "iso": "NLD",
+      "zone": "Europe/Amsterdam",
+      "offset_minutes": 60
+    },
+    {
+      "country": "Norwegen",
+      "iso": "NOR",
+      "zone": "Europe/Oslo",
+      "offset_minutes": 60
+    },
+    {
+      "country": "Nepal",
+      "iso": "NPL",
+      "zone": "Asia/Kathmandu",
+      "offset_minutes": 345
+    },
+    {
+      "country": "Nauru",
+      "iso": "NRU",
+      "zone": "Pacific/Nauru",
+      "offset_minutes": 720
+    },
+    {
+      "country": "Neuseeland",
+      "iso": "NZL",
+      "zone": "Pacific/Auckland",
+      "offset_minutes": 720
+    },
+    {
+      "country": "Oman",
+      "iso": "OMN",
+      "zone": "Asia/Muscat",
+      "offset_minutes": 240
+    },
+    {
+      "country": "Pakistan",
+      "iso": "PAK",
+      "zone": "Asia/Karachi",
+      "offset_minutes": 300
+    },
+    {
+      "country": "Panama",
+      "iso": "PAN",
+      "zone": "America/Panama",
+      "offset_minutes": -300
+    },
+    {
+      "country": "Peru",
+      "iso": "PER",
+      "zone": "America/Lima",
+      "offset_minutes": -300
+    },
+    {
+      "country": "Philippinen",
+      "iso": "PHL",
+      "zone": "Asia/Manila",
+      "offset_minutes": 480
+    },
+    {
+      "country": "Palau",
+      "iso": "PLW",
+      "zone": "Pacific/Palau",
+      "offset_minutes": 540
+    },
+    {
+      "country": "Papua-Neuguinea",
+      "iso": "PNG",
+      "zone": "Pacific/Port_Moresby",
+      "offset_minutes": 600
+    },
+    {
+      "country": "Polen",
+      "iso": "POL",
+      "zone": "Europe/Warsaw",
+      "offset_minutes": 60
+    },
+    {
+      "country": "Nordkorea",
+      "iso": "PRK",
+      "zone": "Asia/Pyongyang",
+      "offset_minutes": 540
+    },
+    {
+      "country": "Portugal",
+      "iso": "PRT",
+      "zone": "Europe/Lisbon",
+      "offset_minutes": 0
+    },
+    {
+      "country": "Paraguay",
+      "iso": "PRY",
+      "zone": "America/Asuncion",
+      "offset_minutes": -180
+    },
+    {
+      "country": "Katar",
+      "iso": "QAT",
+      "zone": "Asia/Qatar",
+      "offset_minutes": 180
+    },
+    {
+      "country": "Rumänien",
+      "iso": "ROU",
+      "zone": "Europe/Bucharest",
+      "offset_minutes": 120
+    },
+    {
+      "country": "Russland",
+      "iso": "RUS",
+      "zone": "Europe/Moscow",
+      "offset_minutes": 180
+    },
+    {
+      "country": "Ruanda",
+      "iso": "RWA",
+      "zone": "Africa/Kigali",
+      "offset_minutes": 120
+    },
+    {
+      "country": "Saudi-Arabien",
+      "iso": "SAU",
+      "zone": "Asia/Riyadh",
+      "offset_minutes": 180
+    },
+    {
+      "country": "Sudan",
+      "iso": "SDN",
+      "zone": "Africa/Khartoum",
+      "offset_minutes": 120
+    },
+    {
+      "country": "Senegal",
+      "iso": "SEN",
+      "zone": "Africa/Dakar",
+      "offset_minutes": 0
+    },
+    {
+      "country": "Singapur",
+      "iso": "SGP",
+      "zone": "Asia/Singapore",
+      "offset_minutes": 480
+    },
+    {
+      "country": "Salomonen",
+      "iso": "SLB",
+      "zone": "Pacific/Guadalcanal",
+      "offset_minutes": 660
+    },
+    {
+      "country": "Sierra Leone",
+      "iso": "SLE",
+      "zone": "Africa/Freetown",
+      "offset_minutes": 0
+    },
+    {
+      "country": "El Salvador",
+      "iso": "SLV",
+      "zone": "America/El_Salvador",
+      "offset_minutes": -360
+    },
+    {
+      "country": "San Marino",
+      "iso": "SMR",
+      "zone": "Europe/San_Marino",
+      "offset_minutes": 60
+    },
+    {
+      "country": "Somalia",
+      "iso": "SOM",
+      "zone": "Africa/Mogadishu",
+      "offset_minutes": 180
+    },
+    {
+      "country": "Serbien",
+      "iso": "SRB",
+      "zone": "Europe/Belgrade",
+      "offset_minutes": 60
+    },
+    {
+      "country": "Südsudan",
+      "iso": "SSD",
+      "zone": "Africa/Juba",
+      "offset_minutes": 120
+    },
+    {
+      "country": "São Tomé und Príncipe",
+      "iso": "STP",
+      "zone": "Africa/Sao_Tome",
+      "offset_minutes": 0
+    },
+    {
+      "country": "Suriname",
+      "iso": "SUR",
+      "zone": "America/Paramaribo",
+      "offset_minutes": -180
+    },
+    {
+      "country": "Slowakei",
+      "iso": "SVK",
+      "zone": "Europe/Bratislava",
+      "offset_minutes": 60
+    },
+    {
+      "country": "Slowenien",
+      "iso": "SVN",
+      "zone": "Europe/Ljubljana",
+      "offset_minutes": 60
+    },
+    {
+      "country": "Schweden",
+      "iso": "SWE",
+      "zone": "Europe/Stockholm",
+      "offset_minutes": 60
+    },
+    {
+      "country": "Eswatini",
+      "iso": "SWZ",
+      "zone": "Africa/Mbabane",
+      "offset_minutes": 120
+    },
+    {
+      "country": "Seychellen",
+      "iso": "SYC",
+      "zone": "Indian/Mahe",
+      "offset_minutes": 240
+    },
+    {
+      "country": "Syrien",
+      "iso": "SYR",
+      "zone": "Asia/Damascus",
+      "offset_minutes": 180
+    },
+    {
+      "country": "Tschad",
+      "iso": "TCD",
+      "zone": "Africa/Ndjamena",
+      "offset_minutes": 60
+    },
+    {
+      "country": "Togo",
+      "iso": "TGO",
+      "zone": "Africa/Lome",
+      "offset_minutes": 0
+    },
+    {
+      "country": "Thailand",
+      "iso": "THA",
+      "zone": "Asia/Bangkok",
+      "offset_minutes": 420
+    },
+    {
+      "country": "Tadschikistan",
+      "iso": "TJK",
+      "zone": "Asia/Dushanbe",
+      "offset_minutes": 300
+    },
+    {
+      "country": "Turkmenistan",
+      "iso": "TKM",
+      "zone": "Asia/Ashgabat",
+      "offset_minutes": 300
+    },
+    {
+      "country": "Osttimor",
+      "iso": "TLS",
+      "zone": "Asia/Dili",
+      "offset_minutes": 540
+    },
+    {
+      "country": "Tonga",
+      "iso": "TON",
+      "zone": "Pacific/Tongatapu",
+      "offset_minutes": 780
+    },
+    {
+      "country": "Trinidad und Tobago",
+      "iso": "TTO",
+      "zone": "America/Port_of_Spain",
+      "offset_minutes": -240
+    },
+    {
+      "country": "Tunesien",
+      "iso": "TUN",
+      "zone": "Africa/Tunis",
+      "offset_minutes": 60
+    },
+    {
+      "country": "Türkei",
+      "iso": "TUR",
+      "zone": "Europe/Istanbul",
+      "offset_minutes": 180
+    },
+    {
+      "country": "Tuvalu",
+      "iso": "TUV",
+      "zone": "Pacific/Funafuti",
+      "offset_minutes": 720
+    },
+    {
+      "country": "Tansania",
+      "iso": "TZA",
+      "zone": "Africa/Dar_es_Salaam",
+      "offset_minutes": 180
+    },
+    {
+      "country": "Uganda",
+      "iso": "UGA",
+      "zone": "Africa/Kampala",
+      "offset_minutes": 180
+    },
+    {
+      "country": "Ukraine",
+      "iso": "UKR",
+      "zone": "Europe/Simferopol",
+      "offset_minutes": 180
+    },
+    {
+      "country": "Uruguay",
+      "iso": "URY",
+      "zone": "America/Montevideo",
+      "offset_minutes": -180
+    },
+    {
+      "country": "Vereinigte Staaten",
+      "iso": "USA",
+      "zone": "America/New_York",
+      "offset_minutes": -300
+    },
+    {
+      "country": "Usbekistan",
+      "iso": "UZB",
+      "zone": "Asia/Samarkand",
+      "offset_minutes": 300
+    },
+    {
+      "country": "St. Vincent und die Grenadinen",
+      "iso": "VCT",
+      "zone": "America/St_Vincent",
+      "offset_minutes": -240
+    },
+    {
+      "country": "Venezuela",
+      "iso": "VEN",
+      "zone": "America/Caracas",
+      "offset_minutes": -240
+    },
+    {
+      "country": "Vietnam",
+      "iso": "VNM",
+      "zone": "Asia/Ho_Chi_Minh",
+      "offset_minutes": 420
+    },
+    {
+      "country": "Vanuatu",
+      "iso": "VUT",
+      "zone": "Pacific/Efate",
+      "offset_minutes": 660
+    },
+    {
+      "country": "Samoa",
+      "iso": "WSM",
+      "zone": "Pacific/Apia",
+      "offset_minutes": 780
+    },
+    {
+      "country": "Jemen",
+      "iso": "YEM",
+      "zone": "Asia/Aden",
+      "offset_minutes": 180
+    },
+    {
+      "country": "Südafrika",
+      "iso": "ZAF",
+      "zone": "Africa/Johannesburg",
+      "offset_minutes": 120
+    },
+    {
+      "country": "Sambia",
+      "iso": "ZMB",
+      "zone": "Africa/Lusaka",
+      "offset_minutes": 120
+    },
+    {
+      "country": "Simbabwe",
+      "iso": "ZWE",
+      "zone": "Africa/Harare",
+      "offset_minutes": 120
+    }
+  ]
+}

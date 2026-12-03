@@ -1,0 +1,156 @@
+[
+  {
+    "key": "global_m2",
+    "label": "Bank Deposits (Million GD)",
+    "impact": "Net liquidity component",
+    "percent": false,
+    "yield_value": false
+  },
+  {
+    "key": "central_bank_balance_sheets",
+    "label": "Central Bank Balance Sheets",
+    "impact": "Net liquidity component",
+    "percent": false,
+    "yield_value": false
+  },
+  {
+    "key": "rrp",
+    "label": "Global RRP",
+    "impact": "Drains net liquidity",
+    "percent": false,
+    "yield_value": false
+  },
+  {
+    "key": "tga",
+    "label": "Global TGA",
+    "impact": "Drains net liquidity",
+    "percent": false,
+    "yield_value": false
+  },
+  {
+    "key": "avg_3y_yield",
+    "label": "Avg 3Y Gov. Yield",
+    "impact": "Short-rate expectations",
+    "percent": true,
+    "yield_value": true
+  },
+  {
+    "key": "avg_5y_yield",
+    "label": "Avg 5Y Gov. Yield",
+    "impact": "Curve belly and funding reference",
+    "percent": true,
+    "yield_value": true
+  },
+  {
+    "key": "avg_10y_yield",
+    "label": "Avg 10Y Gov. Yield",
+    "impact": "Bond valuation context",
+    "percent": true,
+    "yield_value": true
+  },
+  {
+    "key": "yield_curve_3y10y",
+    "label": "3Y-10Y Yield Curve",
+    "impact": "Stocks when inverted",
+    "percent": true,
+    "yield_value": false
+  },
+  {
+    "key": "global_cpi",
+    "label": "Global CPI",
+    "impact": "Macro regime reference",
+    "percent": true,
+    "yield_value": false
+  },
+  {
+    "key": "global_gdp_growth",
+    "label": "Global Output Growth (GDP Proxy)",
+    "impact": "Macro regime reference",
+    "percent": true,
+    "yield_value": false
+  },
+  {
+    "key": "global_unemployment",
+    "label": "Global Non-Employment",
+    "impact": "Macro regime reference",
+    "percent": true,
+    "yield_value": false
+  },
+  {
+    "key": "expected_global_growth",
+    "label": "Expected Global Growth",
+    "impact": "Market growth expectation",
+    "percent": true,
+    "yield_value": false
+  },
+  {
+    "key": "expected_global_cpi",
+    "label": "Expected Global CPI",
+    "impact": "Inflation expectation",
+    "percent": true,
+    "yield_value": false
+  },
+  {
+    "key": "expected_avg_policy_rate",
+    "label": "Expected Avg Policy Rate",
+    "impact": "Policy-rate expectation",
+    "percent": true,
+    "yield_value": true
+  },
+  {
+    "key": "macro_surprise_index",
+    "label": "Macro Surprise Index",
+    "impact": "Report surprise impulse",
+    "percent": true,
+    "yield_value": false
+  },
+  {
+    "key": "vix",
+    "label": "Market Stress Index",
+    "impact": "Stock risk pressure",
+    "percent": false,
+    "yield_value": false
+  },
+  {
+    "key": "net_liquidity",
+    "label": "Liquidity Composite",
+    "impact": "Stocks and crypto",
+    "percent": false,
+    "yield_value": false
+  },
+  {
+    "key": "regime_risk_score",
+    "label": "Regime Risk Score",
+    "impact": "Risk-on / risk-off regime",
+    "percent": true,
+    "yield_value": false
+  },
+  {
+    "key": "regime_inflation_score",
+    "label": "Regime Inflation Score",
+    "impact": "Inflation regime pressure",
+    "percent": true,
+    "yield_value": false
+  },
+  {
+    "key": "regime_growth_score",
+    "label": "Regime Growth Score",
+    "impact": "Growth regime pressure",
+    "percent": true,
+    "yield_value": false
+  },
+  {
+    "key": "regime_liquidity_score",
+    "label": "Liquidity Pressure · 90-Day Trend",
+    "impact": "Liquidity regime pressure",
+    "percent": true,
+    "yield_value": false
+  },
+  {
+    "key": "regime_credit_stress",
+    "label": "Regime Credit Stress",
+    "impact": "Credit-stress regime pressure",
+    "percent": true,
+    "yield_value": false
+  }
+]

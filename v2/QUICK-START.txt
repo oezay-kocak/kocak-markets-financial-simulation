@@ -1,0 +1,7 @@
+Kocak Markets 2 | Windows x64 quick start
+
+Extract the entire ZIP into a new folder. Keep the executable, DLLs, and notices together. Double-click kocak-desktop.exe. The desktop interface uses Microsoft's Evergreen WebView2 Runtime for Windows. If your system is missing it, obtain the x64 runtime from Microsoft's official WebView2 download page: https://developer.microsoft.com/microsoft-edge/webview2/
+
+Choose Young World and select Create World for a short demo. Open Markets, select an instrument, then advance the simulation to see its price history develop. Use Save World before closing. Reopen the app and load the saved world to continue.
+
+Windows prerequisites: Microsoft Edge WebView2 Evergreen Runtime (x64) and Microsoft Visual C++ v14 Redistributable (x64). If Windows reports a missing MSVCP140 or VCRUNTIME140 DLL, install Microsoft's x64 redistributable from https://aka.ms/vc14/vc_redist.x64.exe and relaunch. For a managed PC, your IT administrator can provide these prerequisites. Rust, Node.js, pnpm and a separate DuckDB installation are not required.

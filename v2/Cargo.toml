@@ -1,0 +1,21 @@
+[workspace]
+members = ["crates/engine", "crates/history", "src-tauri"]
+default-members = ["crates/engine"]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "LicenseRef-Proprietary"
+
+[profile.dev]
+debug = 0
+incremental = false
+
+[profile.test]
+debug = 0
+incremental = false
+
+[profile.release]
+strip = "debuginfo"
+
