@@ -4,7 +4,7 @@ Kocak Markets 2 is a Windows desktop simulation of a fictional economy and its f
 
 [V2 overview](v2/README.md) · [RC2 release notes](v2/RELEASE-NOTES.md) · [Windows build instructions](v2/BUILD-WINDOWS.md)
 
-The V2 application code is proprietary and available for inspection. Third-party components retain their own terms. The historical V1 Python edition below is covered by the [V1 MIT License](LICENSE).
+The V2 application code is proprietary and available for inspection. Third-party components retain their own terms. The historical [V1 Python edition](https://github.com/oezay-kocak/kocak-markets-financial-simulation/tree/b3d58e4478c3ece5121f86a86aee3d51eb5f5c80) described below is covered by the [V1 MIT License](LICENSE).
 
 ## Kocak Markets V1 — Historical Python edition
 
