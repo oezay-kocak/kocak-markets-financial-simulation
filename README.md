@@ -6,19 +6,19 @@ Kocak Markets 2 is a Windows desktop simulation of a fictional economy and its f
 
 ### Kocak Markets 2 screenshots
 
-Captured in hidden WebView2 test runs using fresh synthetic Young Worlds. The Stocks and Forex images show the updated overview charts. Select an image to open it at full size.
+Captured from Kocak Markets 2 at 1920 × 1080 using a synthetic Young World. Open any image to view it at full size.
 
 [![Stocks workspace with a simulated equity list and selected quote and chart](v2/screenshots/equity.png)](v2/screenshots/equity.png)
 
-**Stocks.** Compare simulated equity quotes alongside the selected company's full-height chart, market cap and rating.
+**Stocks.** Compare simulated equity quotes alongside a full-height chart with accumulated price history, market cap and rating.
 
-[![FX workspace filtered to ARS and GD with the ARS/GD hourly price chart](v2/screenshots/fx.png)](v2/screenshots/fx.png)
+[![FX workspace filtered to ARS and GD with the ARS/GD price chart](v2/screenshots/fx.png)](v2/screenshots/fx.png)
 
-**Forex.** ARS/GD shows hourly simulated prices in a permanent chart pane after advancing the world.
+**Forex.** Follow the simulated ARS/GD price history in a permanent chart pane beside the exchange-rate table.
 
-[![Macro world overview showing simulated GDP, policy rates and inflation assumptions](v2/screenshots/macro.png)](v2/screenshots/macro.png)
+[![Macro world overview showing simulated GDP, policy rates and inflation](v2/screenshots/macro.png)](v2/screenshots/macro.png)
 
-**Macro.** Compare country indicators. At this early stage the view identifies values based on opening assumptions.
+**Macro.** Compare simulated country indicators, including GDP, policy rates, inflation and sovereign ratings.
 
 
 ### What V2 adds
