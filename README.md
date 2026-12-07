@@ -6,7 +6,7 @@ Kocak Markets 2 is a Windows desktop simulation of a fictional economy and its f
 
 ### Kocak Markets 2 screenshots
 
-Captured from Kocak Markets 2 at 1920 × 1080 using a synthetic Young World. Open any image to view it at full size.
+Captured from Kocak Markets 2 at 1920 × 1080. The macro view shows the same synthetic world later in the simulation. Open any image to view it at full size.
 
 [![Stocks workspace with a simulated equity list and selected quote and chart](v2/screenshots/equity.png)](v2/screenshots/equity.png)
 
@@ -18,7 +18,7 @@ Captured from Kocak Markets 2 at 1920 × 1080 using a synthetic Young World. Ope
 
 [![Macro world overview showing simulated GDP, policy rates and inflation](v2/screenshots/macro.png)](v2/screenshots/macro.png)
 
-**Macro.** Compare simulated country indicators, including GDP, policy rates, inflation and sovereign ratings.
+**Macro.** Compare GDP, policy rates, inflation and non-employment across simulated countries after the first monthly reports.
 
 
 ### What V2 adds
